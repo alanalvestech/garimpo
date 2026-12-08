@@ -1,8 +1,81 @@
 {
   "category": "Arxiv",
-  "updated_at": "2026-11-22 17:54 UTC",
+  "updated_at": "2026-12-08 21:58 UTC",
   "pending": false,
   "items": [
+    {
+      "title": "MiniMax-M4: Escalando a Inteligencia de Modelo sob Restricoes de Computacao",
+      "links": [
+        "https://arxiv.org/abs/2612.11484"
+      ],
+      "summary": "O MiniMax-M4 e um modelo multimodal de mistura de especialistas, com 2,74 trilhoes de parametros totais, 66 bilhoes ativos e contexto de um milhao de tokens. Ele utiliza atencao esparsa e offload de cache KV para SSD.",
+      "authors": [
+        "MiniMax team"
+      ],
+      "published_at": "2026-12-07",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "CausalViT: Um Codificador de Visao Causal Nativo em Escala de Milhoes de Tokens",
+      "links": [
+        "https://arxiv.org/abs/2612.11463"
+      ],
+      "summary": "O CausalViT emprega uma espinha dorsal hibrida com estado recorrente e atencao mista para processar imagens e videos. Ele descarta ate 75 por cento dos tokens visuais sem perda expressiva de precisao.",
+      "authors": [
+        "Muxi Diao",
+        "Lele Yang",
+        "Jiankang Chen",
+        "et al."
+      ],
+      "published_at": "2026-12-07",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Modelos de Decisao de Acao para Uso de Computador",
+      "links": [
+        "https://arxiv.org/abs/2612.11711"
+      ],
+      "summary": "Um professor usa previsao privilegiada para comparar acoes concorrentes, enquanto um aluno aprende essas preferencias a partir do historico. O metodo atinge 60,1 por cento no OSWorld-Verified.",
+      "authors": [
+        "Zixian Ma",
+        "Piotr Teterwak",
+        "Kate Saenko",
+        "Ranjay Krishna"
+      ],
+      "published_at": "2026-12-07",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Ofuscacao como a Proxima Etapa de Inocoes de Prompt",
+      "links": [
+        "https://arxiv.org/abs/2612.11588"
+      ],
+      "summary": "O Dolos consiste em uma imagem adversarial que carrega uma injecao de prompt ofuscada acionada apenas por uma frase gatilho. Defensores recuperam a carga util em apenas 6 por cento dos casos.",
+      "authors": [
+        "Andrei Baroian",
+        "Jie Zhang",
+        "Avital Shafran",
+        "Florian Tramèr"
+      ],
+      "published_at": "2026-12-07",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "A Hipotese de Mercado Eficiente de IA: Arbitragem de Ensemble e Monocultura de Modelos",
+      "links": [
+        "https://arxiv.org/abs/2612.11677"
+      ],
+      "summary": "A incapacidade de ensembles de modelos baratos superarem a fronteira de custo e desempenho de modelos unicos implica erros concentrados e nucleos dificeis compartilhados. Dados trimestrais de LLMs comerciais corroboram a teoria.",
+      "authors": [
+        "Surbhi Goel",
+        "Meena Jagadeesan",
+        "Michael Kearns",
+        "Sophia Pi",
+        "Aaron Roth"
+      ],
+      "published_at": "2026-12-07",
+      "date": "2026-12-07"
+    },
     {
       "title": "VR-SparseQuant: Quantização FP4 Precisa com Esparsidade 2:4 em Vera Rubin",
       "links": [
