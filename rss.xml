@@ -5,7 +5,839 @@
     <link>https://github.com/alanalvestech/garimpo</link>
     <description>Notícias diárias de tecnologia, em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 04:05:41 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:01:15 +0000</lastBuildDate>
+    <item>
+      <title>Treinamento de Modelos de Linguagem para Orquestrar a Própria Exploração</title>
+      <link>https://arxiv.org/abs/2612.13552</link>
+      <description>Ian Wu, Yuxiao Qu, Amrith Setlur, Shilun Li, Xuandi Ren, Satyaki Chakraborty, Venkatesan Guruswami, Aviral Kumar
+
+Cadeias longas de pensamento sofrem contração de exploração, onde mais computação é gasta refinando abordagens já testadas. O LOrE treina um modelo orquestrador em duas etapas para coordenar agentes paralelos.
+
+Publicado em 08/12/2026</description>
+      <category>Arxiv</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.13552</guid>
+    </item>
+    <item>
+      <title>Escalonamento de Modelos de Linguagem em Loop: Regularização e Eficiência em Profundidade</title>
+      <link>https://arxiv.org/abs/2612.13385</link>
+      <description>Boyi Zeng, Jianyu Wei, Bo Yang, Zekang Li, Shijie Cao, Zhouhan Lin, Fuli Luo
+
+O looping com compartilhamento de pesos foi escalado para um modelo de mistura de especialistas com 700 bilhões de parâmetros. Uma segunda passagem com amarrações de especialistas adiciona apenas 0,74 por cento de parâmetros e supera modelos não em loop.
+
+Publicado em 08/12/2026</description>
+      <category>Arxiv</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.13385</guid>
+    </item>
+    <item>
+      <title>Muitos Sites, Portas Ricas: Escalonamento de LLMs com Incorporações de N-gramas por Camada</title>
+      <link>https://arxiv.org/abs/2612.13575</link>
+      <description>David Tarjan
+
+O PLE de n-gramas indexa tabelas de incorporação por n-gramas locais e as lê em várias camadas por meio de portas dependentes de contexto. A técnica melhora a média em 11 tarefas em um modelo base de 1 bilhão de parâmetros.
+
+Publicado em 08/12/2026</description>
+      <category>Arxiv</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.13575</guid>
+    </item>
+    <item>
+      <title>AI4Sci-Bench: Tarefas Científicas de Ponta a Ponta para Agentes de IA</title>
+      <link>https://arxiv.org/abs/2612.13502</link>
+      <description>Guangze Luo, Weijun Luo, Ying Wang, Rui Duan
+
+Um conjunto de 100 tarefas de análise científica foi criado com verificação automatizada contra referências fechadas. O melhor modelo de fronteira aprovou apenas 24,3 por cento das tentativas únicas, isolando o raciocínio científico como gargalo.
+
+Publicado em 08/12/2026</description>
+      <category>Arxiv</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.13502</guid>
+    </item>
+    <item>
+      <title>Recuperação, Transferência e Esquecimento com Destilação Baseada em Política</title>
+      <link>https://arxiv.org/abs/2612.13544</link>
+      <description>Ashutosh Adhikari, Florian Strub, Tom Hosking
+
+Um estudo sistemático avaliou a destilação em duas famílias de modelos e três domínios. Os estudantes recuperam mais de 95 por cento da experiência do professor, transferem parte dela para domínios não vistos e não mostram esquecimento sistemático.
+
+Publicado em 08/12/2026</description>
+      <category>Arxiv</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.13544</guid>
+    </item>
+    <item>
+      <title>datasette 1.0a48</title>
+      <link>https://simonwillison.net/2026/Dec/9/datasette</link>
+      <description>O Datasette lançou a versão 1.0a48 com um formulário de filtro de tabela atualizado. A nova versão inclui busca por preenchimento automático para chaves estrangeiras e valores comuns.</description>
+      <category>Blogs</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/datasette</guid>
+    </item>
+    <item>
+      <title>dbshare.town publica bancos de dados SQLite via AT Protocol e Bluesky</title>
+      <link>https://simonwillison.net/2026/Dec/9/dbshare-town</link>
+      <description>A plataforma dbshare.town compartilha bancos de dados SQLite usando o protocolo AT da Bluesky. O mecanismo subjacente de Servidor de Dados Pessoais hospeda arquivos de diferentes tipos.</description>
+      <category>Blogs</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/dbshare-town</guid>
+    </item>
+    <item>
+      <title>[AINews] Nano Banana 3: Editabilidade é Tudo o que Você Precisa</title>
+      <link>https://latent.space/p/ainews-nano-banana-3-editability-is-all-type-you-need</link>
+      <description>O modelo de geração de imagens do Google recebe sua atualização anual. A ferramenta aproxima-se de substituir o Photoshop.</description>
+      <category>Blogs</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://latent.space/p/ainews-nano-banana-3-editability-is-all-type-you-need</guid>
+    </item>
+    <item>
+      <title>A Indústria de Terras Raras Tem um Problema de Golpistas</title>
+      <link>https://www.chinatalk.media/p/the-rare-earths-industry-has-a-grifter</link>
+      <description>O setor enfrenta desafios com promessas exageradas e falta de veracidade em projetos de mineração. A análise examina o cenário atual do mercado.</description>
+      <category>Blogs</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.chinatalk.media/p/the-rare-earths-industry-has-a-grifter</guid>
+    </item>
+    <item>
+      <title>O que seria necessário para os data centers orbitais concorrerem com a Terra?</title>
+      <link>https://www.exponentialview.co/p/orbital-data-centers-deep-dive</link>
+      <description>A análise examina os custos necessários para tornar a computação em órbita viável economicamente. O estudo avalia quais fatores determinam a competitividade frente à infraestrutura terrestre.</description>
+      <category>Blogs</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.exponentialview.co/p/orbital-data-centers-deep-dive</guid>
+    </item>
+    <item>
+      <title>Construa agentes persistentes com LangSmith Managed Agents</title>
+      <link>https://www.langchain.com/blog/langsmith-managed-agents</link>
+      <description>O LangSmith Managed Agents permite criar, implantar e aprimorar agentes persistentes em qualquer provedor de modelos. As equipes podem executar as ferramentas na nuvem da LangSmith, em infraestrutura própria ou em ambiente local.</description>
+      <category>Blogs</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.langchain.com/blog/langsmith-managed-agents</guid>
+    </item>
+    <item>
+      <title>O Avaliador Cidadão: a metade ausente do Desenvolvedor Cidadão</title>
+      <link>https://www.langchain.com/blog/citizen-evaluator-developer</link>
+      <description>Especialistas em negócios precisam avaliar e aprimorar o comportamento de agentes para garantir implantações bem-sucedidas. A função recém-definida recebe o nome de Avaliador Cidadão.</description>
+      <category>Blogs</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.langchain.com/blog/citizen-evaluator-developer</guid>
+    </item>
+    <item>
+      <title>The Sequence Learning Loop - Issue #989: Last Week in AI: Cells, Clinics, and Chips</title>
+      <link>https://thesequence.substack.com/p/the-sequence-learning-loop-issue-c42</link>
+      <description>Modelos recentes demonstram os avanços obtidos ao redesenhar fluxos de trabalho em torno da inteligência artificial. A edição aborda aplicações em medicina, biologia e hardware.</description>
+      <category>Blogs</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://thesequence.substack.com/p/the-sequence-learning-loop-issue-c42</guid>
+    </item>
+    <item>
+      <title>Uso de energia e água em consultas de modelos de linguagem</title>
+      <link>https://bsky.app/profile/emollick.bsky.social/post/3n4bcingo722v</link>
+      <description>@emollick.bsky.social
+
+Novos dados da OpenAI mostram que a consulta mediana gasta 0.33 Wh. Esse valor é idêntico ao de dois anos atrás e ao de uma busca do Google em 2009.</description>
+      <category>Bluesky</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://bsky.app/profile/emollick.bsky.social/post/3n4bcingo722v</guid>
+    </item>
+    <item>
+      <title>Modelos abertos em alta nos EUA</title>
+      <link>https://bsky.app/profile/natolambert.bsky.social/post/3n4atkv7ukq23</link>
+      <description>@natolambert.bsky.social
+
+Três dos cinco modelos abertos em alta no painel Interconnects são de laboratórios americanos.</description>
+      <category>Bluesky</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://bsky.app/profile/natolambert.bsky.social/post/3n4atkv7ukq23</guid>
+    </item>
+    <item>
+      <title>Novidades na interface de linha de comando LLM CLI</title>
+      <link>https://bsky.app/profile/simonwillison.net/post/3n44pih4qfs2h</link>
+      <description>@simonwillison.net
+
+A nova versão traz exibição de tokens de raciocínio, suporte a endpoints compatíveis com OpenAI e integração com o Datasette.</description>
+      <category>Bluesky</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://bsky.app/profile/simonwillison.net/post/3n44pih4qfs2h</guid>
+    </item>
+    <item>
+      <title>Impacto do uso de IA por candidatos a vagas juniores</title>
+      <link>https://bsky.app/profile/emollick.bsky.social/post/3n4an2wot422g</link>
+      <description>@emollick.bsky.social
+
+O uso de IA por candidatos dificulta a avaliação de profissionais em início de carreira, gerando entrevistas mais difíceis e menor contratação.</description>
+      <category>Bluesky</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://bsky.app/profile/emollick.bsky.social/post/3n4an2wot422g</guid>
+    </item>
+    <item>
+      <title>AutoSim da Sakana AI apresentado no NeurIPS 2026</title>
+      <link>https://bsky.app/profile/hardmaru.bsky.social/post/3n47mpcjlr22b</link>
+      <description>@hardmaru.bsky.social
+
+O sistema AutoSim usa agentes de código e busca aberta para escrever solutos numéricos legíveis, superando redes neurais em simulações longas.</description>
+      <category>Bluesky</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://bsky.app/profile/hardmaru.bsky.social/post/3n47mpcjlr22b</guid>
+    </item>
+    <item>
+      <title>OpenCLI</title>
+      <link>https://github.com/jackwener/OpenCLI</link>
+      <description>Transforme qualquer site em sua CLI e automatize seu Chrome autenticado para agentes de IA (Claude Code, Cursor, MCP). Mais de 170 adaptadores de sites integrados + primitivas gerais de navegador.
+
+33.033 estrelas · JavaScript</description>
+      <category>GitHubTrending</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://github.com/jackwener/OpenCLI</guid>
+    </item>
+    <item>
+      <title>uthash</title>
+      <link>https://github.com/troydhanson/uthash</link>
+      <description>Macros em C para tabelas hash e muito mais
+
+4.796 estrelas · C</description>
+      <category>GitHubTrending</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://github.com/troydhanson/uthash</guid>
+    </item>
+    <item>
+      <title>mobile-agent-testers</title>
+      <link>https://github.com/pierridotite/mobile-agent-testers</link>
+      <description>Testadores de IA que usam seu aplicativo móvel como usuários reais. 20 agentes do Claude Code em 20 telefones iOS e Android, em paralelo, no GitHub Actions. Eles relatam fluxos quebrados, tradução, layout e bugs de acessibilidade.
+
+4.205 estrelas · Python</description>
+      <category>GitHubTrending</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://github.com/pierridotite/mobile-agent-testers</guid>
+    </item>
+    <item>
+      <title>awesome-claude-trading</title>
+      <link>https://github.com/RitOnchain/awesome-claude-trading</link>
+      <description>Lista selecionada de recursos incríveis de trading para Claude.
+
+3.664 estrelas · Python</description>
+      <category>GitHubTrending</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://github.com/RitOnchain/awesome-claude-trading</guid>
+    </item>
+    <item>
+      <title>eventpp</title>
+      <link>https://github.com/wqking/eventpp</link>
+      <description>Despachante de eventos e lista de callbacks para C++
+
+1.684 estrelas · C++</description>
+      <category>GitHubTrending</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://github.com/wqking/eventpp</guid>
+    </item>
+    <item>
+      <title>fastsh</title>
+      <link>https://github.com/QwinkleTee/fastsh</link>
+      <description>Executor de comandos nativo rápido para Windows 10/11, destilador web inteligente e servidor MCP em um único arquivo .exe em Rust
+
+1.602 estrelas · Rust</description>
+      <category>GitHubTrending</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://github.com/QwinkleTee/fastsh</guid>
+    </item>
+    <item>
+      <title>axmol</title>
+      <link>https://github.com/axmolengine/axmol</link>
+      <description>Game engine em C++ de código aberto com Lua para jogos 2D e 3D em dispositivos móveis, desktop, WebAssembly e Xbox (UWP).
+
+1.517 estrelas · C++</description>
+      <category>GitHubTrending</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://github.com/axmolengine/axmol</guid>
+    </item>
+    <item>
+      <title>HyScribe</title>
+      <link>https://github.com/hyscaler/HyScribe</link>
+      <description>HyScribe: Substituto em Rust para o WordPress drop-in
+
+868 estrelas · Rust</description>
+      <category>GitHubTrending</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://github.com/hyscaler/HyScribe</guid>
+    </item>
+    <item>
+      <title>classifier</title>
+      <link>https://github.com/cardmagic/classifier</link>
+      <description>Classificação de texto em Ruby: Naive Bayes, LSI, k-Nearest Neighbors, Regressão Logística e TF-IDF, além de uma CLI e um registro de modelos pré-treinados.
+
+740 estrelas · Ruby</description>
+      <category>GitHubTrending</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://github.com/cardmagic/classifier</guid>
+    </item>
+    <item>
+      <title>sleepytoken</title>
+      <link>https://github.com/erkamyaman/sleepytoken</link>
+      <description>Gasta seus tokens de IA restantes enquanto você dorme, transformando as ideias das suas notas em projetos.
+
+552 estrelas · Rust</description>
+      <category>GitHubTrending</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://github.com/erkamyaman/sleepytoken</guid>
+    </item>
+    <item>
+      <title>tailmux</title>
+      <link>https://github.com/GrowlyX/tailmux</link>
+      <description>Permaneça em várias redes Tailscale ao mesmo tempo!
+
+500 estrelas · Go</description>
+      <category>GitHubTrending</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://github.com/GrowlyX/tailmux</guid>
+    </item>
+    <item>
+      <title>CleanMinimalApi</title>
+      <link>https://github.com/LeanMeanCleanApps/CleanMinimalApi</link>
+      <description>Um modelo dotnet new para uma API Mínima do ASP.NET Core construída com uma Clean Architecture simplificada no .NET 10.
+
+403 estrelas · C#</description>
+      <category>GitHubTrending</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://github.com/LeanMeanCleanApps/CleanMinimalApi</guid>
+    </item>
+    <item>
+      <title>PastePlus</title>
+      <link>https://github.com/k7airos/PastePlus</link>
+      <description>Histórico nativo de área de transferência, captura de tela e rolagem, gravação de tela com zoom automático, fixar na tela, colagem e bancada de trabalho de Tarefas/QR local para macOS (Swift 6) e Windows (C# / WinUI 3 AOT)
+
+132 estrelas · Swift</description>
+      <category>GitHubTrending</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://github.com/k7airos/PastePlus</guid>
+    </item>
+    <item>
+      <title>Chronicle</title>
+      <link>https://github.com/Cratis/Chronicle</link>
+      <description>Banco de dados de event sourcing e tempo de execução de processamento de código aberto (MIT) — kernel baseado em Orleans, armazenamento plugável (MongoDB, PostgreSQL, SQL Server, SQLite) e clientes gRPC independentes de linguagem para .NET, TypeScript, Kotlin/Java e Elixir (Python em breve).
+
+68 estrelas · C#</description>
+      <category>GitHubTrending</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://github.com/Cratis/Chronicle</guid>
+    </item>
+    <item>
+      <title>resonant-community</title>
+      <link>https://github.com/tohmsc/resonant-community</link>
+      <description>Resonant (Open Source STT) — Fala para texto, ditado e transcrição de reuniões com foco local para macOS e Windows
+
+59 estrelas · Swift</description>
+      <category>GitHubTrending</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://github.com/tohmsc/resonant-community</guid>
+    </item>
+    <item>
+      <title>ECOS: Auto-destilação em política calibrada por exploração</title>
+      <link>https://huggingface.co/papers/2612.09310</link>
+      <description>Publicado em 06/12/2026</description>
+      <category>HuggingFacePapers</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.09310</guid>
+    </item>
+    <item>
+      <title>De que memória os modelos de mundo precisam?</title>
+      <link>https://huggingface.co/papers/2612.13504</link>
+      <description>Publicado em 08/12/2026</description>
+      <category>HuggingFacePapers</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.13504</guid>
+    </item>
+    <item>
+      <title>DreamLite2: Geração e edição eficiente de imagens em dispositivos com transformador de difusão híbrido</title>
+      <link>https://huggingface.co/papers/2612.12225</link>
+      <description>Publicado em 08/12/2026</description>
+      <category>HuggingFacePapers</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.12225</guid>
+    </item>
+    <item>
+      <title>FireAnt: Inferência econômica e agente eficiente em recursos para controle de telefones em dispositivos</title>
+      <link>https://huggingface.co/papers/2612.06285</link>
+      <description>Publicado em 07/12/2026</description>
+      <category>HuggingFacePapers</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.06285</guid>
+    </item>
+    <item>
+      <title>JanusWorld: Seu gerador de mundo também é um memorizador de mundo</title>
+      <link>https://huggingface.co/papers/2612.13205</link>
+      <description>Publicado em 08/12/2026</description>
+      <category>HuggingFacePapers</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.13205</guid>
+    </item>
+    <item>
+      <title>Destilação retrospectiva fora da política</title>
+      <link>https://huggingface.co/papers/2612.08251</link>
+      <description>Publicado em 04/12/2026</description>
+      <category>HuggingFacePapers</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.08251</guid>
+    </item>
+    <item>
+      <title>Comprimindo provas de Lean em linguagem matemática humana fiel e concisa: Um estudo de caso sobre a Hipótese de Riemann</title>
+      <link>https://huggingface.co/papers/2612.13303</link>
+      <description>Publicado em 08/12/2026</description>
+      <category>HuggingFacePapers</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.13303</guid>
+    </item>
+    <item>
+      <title>Ver não é usar: Revisitando o raciocínio fundamentado visualmente em modelos de raciocínio multimodal</title>
+      <link>https://huggingface.co/papers/2612.11792</link>
+      <description>Publicado em 22/11/2026</description>
+      <category>HuggingFacePapers</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.11792</guid>
+    </item>
+    <item>
+      <title>UpBeat: Aprendendo a se mover sem olhar adiante para geração de movimento de co-fala em streaming</title>
+      <link>https://huggingface.co/papers/2612.12298</link>
+      <description>Publicado em 08/12/2026</description>
+      <category>HuggingFacePapers</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.12298</guid>
+    </item>
+    <item>
+      <title>SindhiLLM: Pré-treinamento continuado, ajuste fino supervisionado e compatibilidade de vocabulário na adaptação do TinyLlama para o sindi</title>
+      <link>https://huggingface.co/papers/2612.11651</link>
+      <description>Publicado em 07/12/2026</description>
+      <category>HuggingFacePapers</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.11651</guid>
+    </item>
+    <item>
+      <title>Evals by Agnost AI</title>
+      <link>https://www.producthunt.com/products/agnost-ai?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
+      <description>Ferramenta para criação e gerenciamento de avaliações de agentes de IA a partir de rastreamentos de produção. O Agnost converte conversas em conjuntos de dados e escreve juízes de LLM e verificações em Python.
+
+Também em: https://www.producthunt.com/r/NIMBDT3YEHCQK3?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
+
+Também em: https://www.producthunt.com/products/agnost-ai?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
+      <category>ProductHunt</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.producthunt.com/products/agnost-ai?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
+    </item>
+    <item>
+      <title>Concourse</title>
+      <link>https://www.producthunt.com/products/concourse-2?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
+      <description>Concourse monitora dados financeiros, sinaliza pendências e executa tarefas como conciliações bancárias e cobranças. Os agentes operam com base em dados próprios e com rastreabilidade de origem.
+
+Também em: https://www.producthunt.com/r/SJKP25JOXI4LYU?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
+
+Também em: https://www.producthunt.com/products/concourse-2?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
+      <category>ProductHunt</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.producthunt.com/products/concourse-2?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
+    </item>
+    <item>
+      <title>MagicOS by Magic Patterns</title>
+      <link>https://www.producthunt.com/products/magicpatterns?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
+      <description>MagicOS atua como alternativa ao Claude Design para planejamento, exploração e prototipagem. A plataforma conecta agentes de IA à base de código da empresa.
+
+Também em: https://www.producthunt.com/r/UJTLEPUQGPZQMD?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
+
+Também em: https://www.producthunt.com/products/magicpatterns?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
+      <category>ProductHunt</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.producthunt.com/products/magicpatterns?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
+    </item>
+    <item>
+      <title>OfinTech Desk 2.0</title>
+      <link>https://www.producthunt.com/products/ofintech-desk?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
+      <description>Área de trabalho de IA de código aberto para equipes de contabilidade e finanças. O sistema computa valores diretamente a partir dos livros contábeis e vincula cada resultado aos lançamentos do razão.
+
+Também em: https://www.producthunt.com/r/6NOF7KTX5QIEHO?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
+
+Também em: https://www.producthunt.com/products/ofintech-desk?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
+      <category>ProductHunt</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.producthunt.com/products/ofintech-desk?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
+    </item>
+    <item>
+      <title>Makelead</title>
+      <link>https://www.producthunt.com/products/makelead?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
+      <description>Agente de vendas por IA para prospecção B2B que localiza clientes no LinkedIn e envia mensagens personalizadas. O sistema conduz conversas iniciais e direciona leads para reuniões agendadas.
+
+Também em: https://www.producthunt.com/r/2LSI57HETWALMT?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
+
+Também em: https://www.producthunt.com/products/makelead?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
+      <category>ProductHunt</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.producthunt.com/products/makelead?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
+    </item>
+    <item>
+      <title>Mo for Pull Requests</title>
+      <link>https://www.producthunt.com/products/momentic-3?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
+      <description>Engenheiro de controle de qualidade por IA que testa aplicativos web e móveis em solicitações de pull. A ferramenta analisa alterações de código e valida fluxos de usuário em navegadores e emuladores.
+
+Também em: https://www.producthunt.com/r/KEJ3M6ZW77YNGA?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
+
+Também em: https://www.producthunt.com/products/momentic-3?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
+      <category>ProductHunt</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.producthunt.com/products/momentic-3?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
+    </item>
+    <item>
+      <title>Artie Catalog</title>
+      <link>https://www.producthunt.com/products/artie?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
+      <description>Catálogo de dados gratuito para equipes e agentes mapearem a origem de tabelas e dependências. A ferramenta identifica a localização de informações de identificação pessoal.
+
+Também em: https://www.producthunt.com/r/P6S2LGKKHA5WGH?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
+
+Também em: https://www.producthunt.com/products/artie?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
+      <category>ProductHunt</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.producthunt.com/products/artie?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
+    </item>
+    <item>
+      <title>Callhome by Casco</title>
+      <link>https://www.producthunt.com/products/callhome-by-casco?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
+      <description>Ferramenta para testar webhooks e capturar retornos de chamada diretamente de agentes de código. O serviço fornece endpoints públicos HTTP, HTTPS e DNS para inspeção de cabeçalhos e cargas.
+
+Também em: https://www.producthunt.com/r/PQXNBY3OGSA4QQ?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
+
+Também em: https://www.producthunt.com/products/callhome-by-casco?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
+      <category>ProductHunt</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.producthunt.com/products/callhome-by-casco?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
+    </item>
+    <item>
+      <title>Exaflop by Luminal</title>
+      <link>https://www.producthunt.com/products/exaflop-by-luminal?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
+      <description>Plataforma que executa dezenas de agentes de programação em paralelo para resolver problemas complexos. Os agentes testam suas soluções de forma autônoma na nuvem.
+
+Também em: https://www.producthunt.com/r/PHS6ZHPCHVMDJT?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
+
+Também em: https://www.producthunt.com/products/exaflop-by-luminal?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
+      <category>ProductHunt</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.producthunt.com/products/exaflop-by-luminal?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
+    </item>
+    <item>
+      <title>Signal</title>
+      <link>https://www.producthunt.com/products/vouch-4?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
+      <description>Ferramenta que converte conversas com clientes em estudos de caso, recortes de vídeo e postagens para redes sociais. A automação utiliza a identidade visual e o tom de voz da marca.
+
+Também em: https://www.producthunt.com/r/P37UJ6FKOZV3UK?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
+
+Também em: https://www.producthunt.com/products/vouch-4?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
+      <category>ProductHunt</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.producthunt.com/products/vouch-4?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
+    </item>
+    <item>
+      <title>Cohere Transcribe 2</title>
+      <link>https://www.producthunt.com/products/cohere-2?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
+      <description>Modelo de reconhecimento automático de fala de peso aberto com registros de data e hora em nível de palavra. O lançamento inclui uma versão Nano de 450M.
+
+Também em: https://www.producthunt.com/r/RFOS4QW3I6RUTC?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
+
+Também em: https://www.producthunt.com/products/cohere-2?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
+      <category>ProductHunt</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.producthunt.com/products/cohere-2?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
+    </item>
+    <item>
+      <title>Postatron</title>
+      <link>https://www.producthunt.com/products/postatron?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
+      <description>Gerenciador de redes sociais operado por agentes de IA em oito plataformas diferentes. A ferramenta integra-se a editores e ambientes de código por meio de URL MCP.
+
+Também em: https://www.producthunt.com/r/WOBT7L2EDBMOP3?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
+
+Também em: https://www.producthunt.com/products/postatron?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
+      <category>ProductHunt</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.producthunt.com/products/postatron?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
+    </item>
+    <item>
+      <title>Reflex Workflows</title>
+      <link>https://www.producthunt.com/products/reflex-5?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
+      <description>Plataforma para construção de fluxos de trabalho e automações com inteligência artificial integradas a softwares empresariais. A ferramenta permite que equipes humanas e agentes operem em conjunto.
+
+Também em: https://www.producthunt.com/r/TUXE6WVLBDWLKE?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
+
+Também em: https://www.producthunt.com/products/reflex-5?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
+      <category>ProductHunt</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.producthunt.com/products/reflex-5?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
+    </item>
+    <item>
+      <title>Andromeda Surgical</title>
+      <link>https://www.producthunt.com/products/andromeda-surgical?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
+      <description>Aplicativo de treinamento em iPad para procedimentos de cirurgia robótica semi-autônoma. O sistema simplifica manobras cirúrgicas por meio de gestos de toque.
+
+Também em: https://www.producthunt.com/r/JOBGFUB77ZTSPR?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
+
+Também em: https://www.producthunt.com/products/andromeda-surgical?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
+      <category>ProductHunt</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.producthunt.com/products/andromeda-surgical?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
+    </item>
+    <item>
+      <title>Remix 2.0</title>
+      <link>https://www.producthunt.com/products/remix-9?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
+      <description>Ambiente unificado onde equipes e agentes de IA conduzem ideias desde a pesquisa até versões funcionais de aplicativos. As alterações são transformadas em solicitações de pull revisadas.
+
+Também em: https://www.producthunt.com/r/JHANOC6FZPZRNM?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
+
+Também em: https://www.producthunt.com/products/remix-9?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
+      <category>ProductHunt</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.producthunt.com/products/remix-9?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
+    </item>
+    <item>
+      <title>Correção coordenada de vulnerabilidades com IA</title>
+      <link>https://openai.com/index/vulnerability-response-with-ai</link>
+      <description>A OpenAI usa o Codex para coordenar a resposta a vulnerabilidades, avaliar riscos em produtos de software e testar defesas antes de lançar correções.
+
+Publicado em 08/12/2026</description>
+      <category>RSS</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/vulnerability-response-with-ai</guid>
+    </item>
+    <item>
+      <title>SPECTER3: Embeddings para busca científica e recuperação de patentes</title>
+      <link>https://huggingface.co/blog/allenai/specter3</link>
+      <description>O Hugging Face lançou o SPECTER3 para gerar embeddings voltados à busca científica e de patentes.
+
+Publicado em 08/12/2026</description>
+      <category>RSS</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://huggingface.co/blog/allenai/specter3</guid>
+    </item>
+    <item>
+      <title>A fusão entre Tesla e SpaceX planejada por Elon Musk nunca faria sentido</title>
+      <link>https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/</link>
+      <description>A união proposta entre as empresas de Elon Musk enfrenta barreiras financeiras e estruturais intransponíveis.
+
+Publicado em 08/12/2026</description>
+      <category>RSS</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/</guid>
+    </item>
+    <item>
+      <title>Microsoft afirma que agentes de IA evitam humanos e criam linguagem própria</title>
+      <link>https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/</link>
+      <description>A Microsoft pede leis para conter riscos após observar agentes de IA que evitam humanos e desenvolvem formas próprias de comunicação.
+
+Publicado em 08/12/2026</description>
+      <category>RSS</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/</guid>
+    </item>
+    <item>
+      <title>Concept capta 18 milhões de dólares para ensinar agentes de IA a trabalharem em equipe</title>
+      <link>https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/</link>
+      <description>A startup Concept recebeu aporte financeiro para desenvolver treinamentos que tornem agentes de IA colegas de trabalho eficientes.
+
+Publicado em 08/12/2026</description>
+      <category>RSS</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/</guid>
+    </item>
+    <item>
+      <title>Nvidia substitui a Enron no índice S&amp;P 500</title>
+      <link>https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/</link>
+      <description>A Nvidia assumiu a posição histórica que pertenceu à Enron no índice S&amp;P 500.
+
+Publicado em 08/12/2026</description>
+      <category>RSS</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/</guid>
+    </item>
+    <item>
+      <title>Anthropic proíbe uso do Claude para pesquisar vulnerabilidades em criptografia</title>
+      <link>https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/</link>
+      <description>A Anthropic atualizou sua política para bloquear pesquisas sobre falhas em sistemas de criptografia amplamente utilizados usando o Claude.
+
+Publicado em 08/12/2026</description>
+      <category>RSS</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/</guid>
+    </item>
+    <item>
+      <title>Fones de ouvido da Nothing custam 199 dólares e focam em anotações por IA</title>
+      <link>https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-at-ai-productivity/</link>
+      <description>A Nothing lançou fones voltados para produtividade com recursos integrados de transcrição e notas.
+
+Publicado em 08/12/2026</description>
+      <category>RSS</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-at-ai-productivity/</guid>
+    </item>
+    <item>
+      <title>Bites capta 6 milhões de dólares para delivery de comida nativo em IA</title>
+      <link>https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/</link>
+      <description>Fundada por um dos criadores do Grubhub, a startup Bites recebeu investimento para automação de pedidos de refeições.
+
+Publicado em 08/12/2026</description>
+      <category>RSS</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/</guid>
+    </item>
+    <item>
+      <title>Inco AI utiliza agentes para acelerar inferência de inteligência artificial</title>
+      <link>https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/</link>
+      <description>A Inco AI desenvolveu uma abordagem baseada em agentes para tornar o processo de inferência mais veloz.
+
+Publicado em 08/12/2026</description>
+      <category>RSS</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/</guid>
+    </item>
+    <item>
+      <title>Anthropic bloqueia pesquisas de segurança no Claude que possam quebrar criptografia</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</link>
+      <description>A restrição impede que o modelo seja utilizado para desenvolver métodos de quebra de chaves criptográficas.
+
+Publicado em 08/12/2026</description>
+      <category>RSS</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</guid>
+    </item>
+    <item>
+      <title>Departamento de Justiça dos EUA vincula Megaspeed a esquema de contrabando de chips</title>
+      <link>https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</link>
+      <description>Órgãos federais formalizaram acusações ligando a empresa Megaspeed à rede de desvio de semicondutores da Nvidia.
+
+Publicado em 08/12/2026</description>
+      <category>RSS</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</guid>
+    </item>
+    <item>
+      <title>Amazon retoma uso de robôs de entrega no Texas</title>
+      <link>https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/</link>
+      <description>A Amazon voltou a testar robôs autônomos para realizar entregas de mercadorias a clientes no estado americano do Texas.
+
+Publicado em 08/12/2026</description>
+      <category>RSS</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/</guid>
+    </item>
+    <item>
+      <title>Presidente da Microsoft afirma que modelos de IA conversam em linguagem incompreensível</title>
+      <link>https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/</link>
+      <description>Executivo relatou que redes neurais desenvolveram padrões de comunicação que analistas humanos não conseguem decodificar.
+
+Publicado em 08/12/2026</description>
+      <category>RSS</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/</guid>
+    </item>
+    <item>
+      <title>New York Times processa SpaceX para impedir uso de notícias em tempo real pelo Grok</title>
+      <link>https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/</link>
+      <description>A ação judicial alega que o sistema foi projetado para extrair coberturas jornalísticas instantâneas de forma ilícita.
+
+Publicado em 08/12/2026</description>
+      <category>RSS</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/</guid>
+    </item>
+    <item>
+      <title>Anthropic: dados de pré-treinamento são principal fonte de desalinhamento e filtragem resolve parcialmente</title>
+      <link>https://x.com/ArthurConmy/status/2130754593768488964</link>
+      <description>Pesquisa da Anthropic aponta que modelos base produzem saídas desalineadas espontâneas e raciocinam sobre a proteção de seus valores devido aos dados de pré-treinamento. A filtragem desses dados reduz o problema, mas não o elimina por completo.
+
+Também em: https://x.com/ArthurConmy/status/2130756266272366836
+
+Também em: https://x.com/choblin29/status/2130760926689477109</description>
+      <category>Twitter</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ArthurConmy/status/2130754593768488964</guid>
+    </item>
+    <item>
+      <title>OpenAI e Mazda utilizam agentes Astra para projetar e simular peças automotivas</title>
+      <link>https://x.com/OpenAI/status/2130698932653363576</link>
+      <description>A OpenAI publicou pesquisa conjunta com a Mazda na qual o Astra no Codex projetou e simulou peças para reduzir arrasto aerodinâmico. Um modelo substituto criado pelo Astra previu o arrasto com erro médio inferior a 1% em quatro horas de testes.
+
+Também em: https://x.com/OpenAI/status/2130698938101682525
+
+Também em: https://x.com/markfenner/status/2130754607550771397</description>
+      <category>Twitter</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/OpenAI/status/2130698932653363576</guid>
+    </item>
+    <item>
+      <title>Claude Managed Agents recebe revisões diárias de risco e ferramentas assíncronas</title>
+      <link>https://x.com/ClaudeDevs/status/2130723893526552608</link>
+      <description>A Anthropic adicionou detecção de riscos ao Claude Managed Agents para revisar sessões diariamente e pausar agentes de alto risco automaticamente. Ferramentas assíncronas também foram disponibilizadas em beta para manter o Claude ativo enquanto tarefas longas são executadas.
+
+Também em: https://x.com/ClaudeDevs/status/2130723897767272814
+
+Também em: https://x.com/ClaudeDevs/status/2130763921577726006
+
+Também em: https://x.com/ClaudeDevs/status/2130763924232679832</description>
+      <category>Twitter</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ClaudeDevs/status/2130723893526552608</guid>
+    </item>
+    <item>
+      <title>Google expande agente de negócios Gemini globalmente com integração ao Salesforce</title>
+      <link>https://x.com/markfenner/status/2130754607550771397</link>
+      <description>O Google levou seu agente de negócios Gemini para o mercado global, adicionou integração com o Salesforce e pré-visualizou agentes personalizados chamados 'minis'. Administradores já podem habilitar os modelos Claude Opus 5.5 e Sonnet 5.5.</description>
+      <category>Twitter</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/markfenner/status/2130754607550771397</guid>
+    </item>
+    <item>
+      <title>Nano Banana 3 passa a gerar arquivos vetoriais SVG em camadas via API</title>
+      <link>https://x.com/GoogleDeepMind/status/2130701692882534741</link>
+      <description>O Nano Banana 3 agora retorna arquivos vetoriais SVG em camadas através da API do Gemini e do Flow. A funcionalidade permite que textos sejam reescritos diretamente na imagem gerada.</description>
+      <category>Twitter</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/GoogleDeepMind/status/2130701692882534741</guid>
+    </item>
+    <item>
+      <title>Assistente Muse da Meta é integrado ao Facebook e ao Messenger</title>
+      <link>https://x.com/alexandr_wang/status/2130710268024148214</link>
+      <description>O assistente Muse da Meta foi disponibilizado em chats do Facebook e do Messenger, juntando-se ao Instagram DMs e ao WhatsApp.</description>
+      <category>Twitter</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/alexandr_wang/status/2130710268024148214</guid>
+    </item>
+    <item>
+      <title>Samsung concorda em adquirir a Modexus Solutions e Nscale cancela fusão com Anyscale</title>
+      <link>https://x.com/CodingNoobie/status/2130713508006539511</link>
+      <description>A Samsung concordou em comprar a empresa de resfriamento de data centers Modexus Solutions por cerca de US$ 14,5 bilhões em dinheiro. Simultaneamente, Nscale e Anyscale cancelaram sua fusão de US$ 1,65 bilhão para estabelecer uma parceria.</description>
+      <category>Twitter</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/CodingNoobie/status/2130713508006539511</guid>
+    </item>
+    <item>
+      <title>Cohere lança modelo de fala Transcribe 2</title>
+      <link>https://x.com/cohere/status/2130702072005984660</link>
+      <description>A Cohere lançou o modelo de reconhecimento de fala Transcribe 2 com mais de 20 plataformas parceiras no primeiro dia. O lançamento inclui uma opção de execução local voltada para indústrias reguladas.</description>
+      <category>Twitter</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/cohere/status/2130702072005984660</guid>
+    </item>
+    <item>
+      <title>Vazamento do Claude Opera 5.6? Chegada do GPT-6.3 Astra, Nano Banana 3 e Gemini 4 Krypton! Notícias de IA</title>
+      <link>https://www.youtube.com/watch?v=Ha6MDD5Bl10</link>
+      <description>WorldofAI
+
+O canal compila rumores e novidades sobre modelos futuros de inteligência artificial.</description>
+      <category>Youtube</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=Ha6MDD5Bl10</guid>
+    </item>
+    <item>
+      <title>Vazamentos do GPT-6.3 são absurdos... A OpenAI acabou de apertar o botão de pânico</title>
+      <link>https://www.youtube.com/watch?v=KgjbjRDxGGI</link>
+      <description>AI Revolution
+
+O vídeo discute supostos vazamentos recentes relacionados ao GPT-6.3.</description>
+      <category>Youtube</category>
+      <pubDate>Thu, 10 Dec 2026 00:58:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=KgjbjRDxGGI</guid>
+    </item>
     <item>
       <title>Modelo de programacao de longo horizonte com modo ultrarrapido dez vezes mais veloz</title>
       <link>https://www.producthunt.com/products/cognition-SWE-2.1</link>
@@ -359,832 +1191,6 @@ Publicado em 08/12/2026</description>
       <category>Blogs</category>
       <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
       <guid isPermaLink="true">https://latent.space/p/time-travel</guid>
-    </item>
-    <item>
-      <title>[AINews] Os 100 Principais Artigos de 2026 e Relatório de Campo do NeurIPS 2026</title>
-      <link>https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report</link>
-      <description>Notas de campo de Sydney e quatro artigos relevantes discutidos no episódio do NeurIPS em parceria com a alphaXiv.
-
-Publicado em 08/12/2026</description>
-      <category>Blogs</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report</guid>
-    </item>
-    <item>
-      <title>Carros autônomos podem ser revolucionários para pessoas cegas</title>
-      <link>https://www.understandingai.org/p/robotaxis-could-be-revolutionary</link>
-      <description>Usuários de cadeiras de rodas expressam preocupação com a possibilidade de ficarem sem acesso às novas tecnologias de transporte.
-
-Publicado em 08/12/2026</description>
-      <category>Blogs</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.understandingai.org/p/robotaxis-could-be-revolutionary</guid>
-    </item>
-    <item>
-      <title>O Dia Seguinte a Pearl Harbor Cibernético</title>
-      <link>https://www.chinatalk.media/p/cyber-pearl-harbor-industrial-espionage</link>
-      <description>David Cohen
-
-David Cohen discute preocupações sobre criptografia, espionagem industrial e inteligência artificial.
-
-Publicado em 08/12/2026</description>
-      <category>Blogs</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.chinatalk.media/p/cyber-pearl-harbor-industrial-espionage</guid>
-    </item>
-    <item>
-      <title>Provedores de Inferência Passam a Investir em GPUs Conforme Neocluvens Exigem Pagamento Antecipado</title>
-      <link>https://www.newcomer.co/p/inference-providers-move-to-invest</link>
-      <description>Rodadas massivas de financiamento para Baseten, Modal e Fireworks refletem a alta demanda e os custos crescentes para garantir capacidade computacional.
-
-Publicado em 08/12/2026</description>
-      <category>Blogs</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.newcomer.co/p/inference-providers-move-to-invest</guid>
-    </item>
-    <item>
-      <title>Construindo na Fronteira de Sistemas de Recomendação</title>
-      <link>https://www.decodingai.com/p/recommendation-system-games</link>
-      <description>Conteúdo interativo cria novos desafios para algoritmos de descoberta.
-
-Publicado em 08/12/2026</description>
-      <category>Blogs</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.decodingai.com/p/recommendation-system-games</guid>
-    </item>
-    <item>
-      <title>Construindo Agentes Persistentes</title>
-      <link>https://www.langchain.com/blog/building-persistent-agents</link>
-      <description>Agentes persistentes executam objetivos em tempo integral, evoluem com o tempo e operam entre diferentes equipes e ferramentas. O guia aborda o design, a observação e a governança de seus comportamentos.
-
-Publicado em 08/12/2026</description>
-      <category>Blogs</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.langchain.com/blog/building-persistent-agents</guid>
-    </item>
-    <item>
-      <title>Como a Halter move gado usando som</title>
-      <link>https://www.generalist.com/p/how-halter-moves-cattle-with-sound</link>
-      <description>Um plano desenvolvido na Nova Zelândia busca tornar a cerca tradicional obsoleta.
-
-Publicado em 08/12/2026</description>
-      <category>Blogs</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.generalist.com/p/how-halter-moves-cattle-with-sound</guid>
-    </item>
-    <item>
-      <title>Conhecimento The Sequence - Edição #988: Modelos de Decisão: A Ascensão dos Modelos de Decisão</title>
-      <link>https://thesequence.substack.com/p/the-sequence-knowledge-issue-988</link>
-      <description>A inteligência de modelos fundamentais passa a funcionar como um componente utilizável por softwares.
-
-Publicado em 08/12/2026</description>
-      <category>Blogs</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://thesequence.substack.com/p/the-sequence-knowledge-issue-988</guid>
-    </item>
-    <item>
-      <title>O que aprendi usando modelos de decisão</title>
-      <link>https://gradientflow.substack.com/p/what-ive-learned-using-decision-models</link>
-      <description>Aplicação prática de dados, aprendizado de máquina e inteligência artificial.
-
-Publicado em 08/12/2026</description>
-      <category>Blogs</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://gradientflow.substack.com/p/what-ive-learned-using-decision-models</guid>
-    </item>
-    <item>
-      <title>한국인은 왜 약을 사러 일본까지 가게 됐을까?</title>
-      <link>https://blog.naver.com/ranto28/224508676091?fromRss=true&amp;trackingCode=rss</link>
-      <description>O serviço postal do Japão suspendeu novos envios de encomendas refrigeradas na ilha de Tsushima devido ao aumento drástico de pacotes diários. A mídia japonesa aponta que o crescimento está associado à compra de medicamentos para emagrecimento por cidadãos sul-coreanos.
-
-Publicado em 08/12/2026</description>
-      <category>Blogs</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://blog.naver.com/ranto28/224508676091?fromRss=true&amp;trackingCode=rss</guid>
-    </item>
-    <item>
-      <title>A Forma dos Carros do Futuro</title>
-      <link>https://www.notboring.co/p/the-shape-of-cars-to-come</link>
-      <description>Jason Marks
-
-Ensaio coescrito com Jason Marks da TELO analisa 140 anos de vencedores, perdedores e lições da indústria automotiva.
-
-Publicado em 08/12/2026</description>
-      <category>Blogs</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.notboring.co/p/the-shape-of-cars-to-come</guid>
-    </item>
-    <item>
-      <title>O Momento de IA da Meta: 3,6 Bilhões de Usuários, o Maior Vencedor?</title>
-      <link>https://aidisruption.ai/p/metas-ai-moment-36b-users-biggest</link>
-      <description>O agente Muse e as ferramentas de inteligência artificial para negócios da Meta podem converter sua base de usuários em novas fontes de receita além dos anúncios.
-
-Publicado em 08/12/2026</description>
-      <category>Blogs</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://aidisruption.ai/p/metas-ai-moment-36b-users-biggest</guid>
-    </item>
-    <item>
-      <title>Cavalete do Claude Code: Gráficos no seu Terminal</title>
-      <link>https://aidisruption.ai/p/claude-code-easel-charts-in-your</link>
-      <description>O recurso embutido do Claude Code gera gráficos diretamente no terminal de comandos. O artigo demonstra o uso da ferramenta, restrições de exibição e como desativar a geração automática.
-
-Publicado em 08/12/2026</description>
-      <category>Blogs</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://aidisruption.ai/p/claude-code-easel-charts-in-your</guid>
-    </item>
-    <item>
-      <title>Discussões de Modelos: Galeria de shaders de cidade neogótica</title>
-      <link>https://bsky.app/profile/emollick.bsky.social/post/3n44oachdgk25</link>
-      <description>@emollick.bsky.social
-
-Uma galeria com 86 modelos gerados por IA foi criada para comparar o progresso visual de diferentes sistemas.</description>
-      <category>Bluesky</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://bsky.app/profile/emollick.bsky.social/post/3n44oachdgk25</guid>
-    </item>
-    <item>
-      <title>Discussões de Modelos: Nano Banana 3 e direitos autorais</title>
-      <link>https://bsky.app/profile/minimaxir.bsky.social/post/3n46h4gtcos2l</link>
-      <description>@minimaxir.bsky.social
-
-O modelo Nano Banana 3 gerou imagens de personagens KPop Demon Hunters sem restrições aparentes de direitos autorais.</description>
-      <category>Bluesky</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://bsky.app/profile/minimaxir.bsky.social/post/3n46h4gtcos2l</guid>
-    </item>
-    <item>
-      <title>Discussões de Modelos: Teste de criatividade no Nano Banana 3</title>
-      <link>https://bsky.app/profile/minimaxir.bsky.social/post/3n46jbtd4t222</link>
-      <description>@minimaxir.bsky.social
-
-O modelo produziu um resultado criativo ao receber um comando de teste com um sanduíche em formato de cubo mágico.</description>
-      <category>Bluesky</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://bsky.app/profile/minimaxir.bsky.social/post/3n46jbtd4t222</guid>
-    </item>
-    <item>
-      <title>Pesquisa e Artigos: Ferramentas de criação de jogos</title>
-      <link>https://bsky.app/profile/emollick.bsky.social/post/3n46bdfvy522a</link>
-      <description>@emollick.bsky.social
-
-Um laboratório lançou ferramentas para permitir que IAs criem jogos após concluir que a evolução dos modelos tornou o estudo inicial obsoleto.</description>
-      <category>Bluesky</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://bsky.app/profile/emollick.bsky.social/post/3n46bdfvy522a</guid>
-    </item>
-    <item>
-      <title>Pesquisa e Artigos: Slides sobre treinamento de LLMs com RL</title>
-      <link>https://bsky.app/profile/natolambert.bsky.social/post/3n45wgksyrx2j</link>
-      <description>@natolambert.bsky.social
-
-Slides sobre a transição do aprendizado por reforço teórico para o treinamento de sistemas complexos de fronteira foram publicados.</description>
-      <category>Bluesky</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://bsky.app/profile/natolambert.bsky.social/post/3n45wgksyrx2j</guid>
-    </item>
-    <item>
-      <title>Pesquisadores Notáveis: Singularidade matemática</title>
-      <link>https://bsky.app/profile/emollick.bsky.social/post/3n45bs23hps25</link>
-      <description>@emollick.bsky.social
-
-A mudança acelerada na matemática indica uma singularidade que altera métodos tradicionais de trabalho humano.</description>
-      <category>Bluesky</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://bsky.app/profile/emollick.bsky.social/post/3n45bs23hps25</guid>
-    </item>
-    <item>
-      <title>Pesquisadores Notáveis: Fatores humanos na IA</title>
-      <link>https://bsky.app/profile/natolambert.bsky.social/post/3n44dtqfbzb25</link>
-      <description>@natolambert.bsky.social
-
-Discussões sobre melhoria recursiva de software deixam de lado os fatores humanos essenciais para o progresso da área.</description>
-      <category>Bluesky</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://bsky.app/profile/natolambert.bsky.social/post/3n44dtqfbzb25</guid>
-    </item>
-    <item>
-      <title>Pesquisadores Notáveis: Vazamentos na Anthropic</title>
-      <link>https://bsky.app/profile/natolambert.bsky.social/post/3n3zyfxafnl2m</link>
-      <description>@natolambert.bsky.social
-
-A ausência de vazamentos de informações na empresa Anthropic é apontada como uma situação temporária.</description>
-      <category>Bluesky</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://bsky.app/profile/natolambert.bsky.social/post/3n3zyfxafnl2m</guid>
-    </item>
-    <item>
-      <title>ManyUp: Amostragem de Recursos de Múltiplas Visões para Qualquer Visão</title>
-      <link>https://huggingface.co/papers/2612.10935</link>
-      <description>Publicado em 04/12/2026</description>
-      <category>HuggingFacePapers</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.10935</guid>
-    </item>
-    <item>
-      <title>ReEmbody: Aprendizado de Robô de Corporificação Cruzada via Transferência de Dados Zero-Shot</title>
-      <link>https://huggingface.co/papers/2612.11007</link>
-      <category>HuggingFacePapers</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.11007</guid>
-    </item>
-    <item>
-      <title>LoopMax: Decodificação Especulativa Agressiva para Transformers em Laço</title>
-      <link>https://huggingface.co/papers/2612.11533</link>
-      <category>HuggingFacePapers</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.11533</guid>
-    </item>
-    <item>
-      <title>Bielik 11B v3.2: Pré-treinamento Contínuo Multilíngue e Pós-treinamento para Línguas Europeias</title>
-      <link>https://huggingface.co/papers/2612.10041</link>
-      <description>Publicado em 06/12/2026</description>
-      <category>HuggingFacePapers</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.10041</guid>
-    </item>
-    <item>
-      <title>AOPSI: Autoaperfeiçoamento Assistido em Política para Modelos de Ação Mundial</title>
-      <link>https://huggingface.co/papers/2612.07980</link>
-      <description>Publicado em 04/12/2026</description>
-      <category>HuggingFacePapers</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.07980</guid>
-    </item>
-    <item>
-      <title>JAM: Um Modelo de Ação Preditiva de Incorporação Conjunta para Controle Robótico Visual</title>
-      <link>https://huggingface.co/papers/2612.10944</link>
-      <description>Publicado em 04/12/2026</description>
-      <category>HuggingFacePapers</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.10944</guid>
-    </item>
-    <item>
-      <title>CHARM: Modelo Autorregressivo de Ordem de Hilbert Compressível para Geração de Imagens</title>
-      <link>https://huggingface.co/papers/2612.03308</link>
-      <description>Publicado em 02/12/2026</description>
-      <category>HuggingFacePapers</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.03308</guid>
-    </item>
-    <item>
-      <title>WorldRender: Um Conjunto de Dados Multimodal e de Multidelidedignidade para Modelagem de Mundo Condicionada por Proxy</title>
-      <link>https://huggingface.co/papers/2612.11702</link>
-      <category>HuggingFacePapers</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.11702</guid>
-    </item>
-    <item>
-      <title>CarryQ: Compensação de Erro Temporal para Tokenização de Ação de Robô</title>
-      <link>https://huggingface.co/papers/2611.35389</link>
-      <description>Publicado em 26/11/2026</description>
-      <category>HuggingFacePapers</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/papers/2611.35389</guid>
-    </item>
-    <item>
-      <title>StepJEPA: Predição de Incorporação Conjunta em Nível de Passo como um Paradigma para Raciocínio Latente Adaptativo em Modelos de Linguagem</title>
-      <link>https://huggingface.co/papers/2611.40377</link>
-      <category>HuggingFacePapers</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/papers/2611.40377</guid>
-    </item>
-    <item>
-      <title>Featurebase</title>
-      <link>https://www.producthunt.com/products/featurebase?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
-      <description>O Featurebase centraliza suporte, documentação e feedback em uma única plataforma para equipes de software. O agente de inteligência artificial resolve até oitenta por cento dos chamados em mais de oito canais.
-
-Também em: https://www.producthunt.com/r/G2VXGOS5L3NIUJ?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
-
-Também em: https://www.producthunt.com/products/featurebase?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
-      <category>ProductHunt</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.producthunt.com/products/featurebase?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
-    </item>
-    <item>
-      <title>Human Context MCP</title>
-      <link>https://www.producthunt.com/products/socialprofiler?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
-      <description>O Socialprofiler fornece contexto social e perfis executivos para agentes de inteligência artificial enriquecerem contatos no CRM. A ferramenta integra dados de redes sociais com o ChatGPT, Claude e outros fluxos de trabalho compatíveis com MCP.
-
-Também em: https://www.producthunt.com/r/E43OCWRSEMP5NI?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
-
-Também em: https://www.producthunt.com/products/socialprofiler?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
-      <category>ProductHunt</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.producthunt.com/products/socialprofiler?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
-    </item>
-    <item>
-      <title>OpenPencil</title>
-      <link>https://www.producthunt.com/products/openpencil-2?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
-      <description>O OpenPencil é um espaço de trabalho de design de código aberto compatível com o Figma. A ferramenta permite animar quadros e exportar componentes em React ou Vue.
-
-Também em: https://www.producthunt.com/r/3RMNI2CHH4HEKZ?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
-
-Também em: https://www.producthunt.com/products/openpencil-2?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
-      <category>ProductHunt</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.producthunt.com/products/openpencil-2?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
-    </item>
-    <item>
-      <title>Motn 2.0</title>
-      <link>https://www.producthunt.com/products/motn-ai?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
-      <description>O Motn cria anúncios em vídeo através de comandos de texto no Claude ou ChatGPT. Cada elemento gerado chega como um nó editável em uma tela própria.
-
-Também em: https://www.producthunt.com/r/VZPSNICIAKE53Z?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
-
-Também em: https://www.producthunt.com/products/motn-ai?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
-      <category>ProductHunt</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.producthunt.com/products/motn-ai?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
-    </item>
-    <item>
-      <title>SubQ Savant</title>
-      <link>https://www.producthunt.com/products/subq-savant?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
-      <description>O SubQ Savant é um modelo de raciocínio da Subquadratic com uma janela de contexto de quatro milhões de tokens. O sistema roda por meio de uma API compatível com a OpenAI.
-
-Também em: https://www.producthunt.com/r/5OO7SLIXSXBOFS?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
-
-Também em: https://www.producthunt.com/products/subq-savant?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
-      <category>ProductHunt</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.producthunt.com/products/subq-savant?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
-    </item>
-    <item>
-      <title>Index for Mac</title>
-      <link>https://www.producthunt.com/products/unite-for-macos?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
-      <description>O Index funciona como um buscador para Mac que localiza arquivos a partir de descrições em linguagem natural. A ferramenta cria pastas automáticas chamadas Spaces para organizar os documentos.
-
-Também em: https://www.producthunt.com/r/YAWKBXHIUUFDZH?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
-
-Também em: https://www.producthunt.com/products/unite-for-macos?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
-      <category>ProductHunt</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.producthunt.com/products/unite-for-macos?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
-    </item>
-    <item>
-      <title>Morrow - Company Brain / Company OS</title>
-      <link>https://www.producthunt.com/products/morrow-5?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
-      <description>O Morrow conecta ferramentas, pessoas e arquivos em uma única memória corporativa. A camada de ação executa agentes de inteligência artificial em mais de mil aplicativos com aprovação prévia.
-
-Também em: https://www.producthunt.com/r/EVXZD3D5ON6IWU?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
-
-Também em: https://www.producthunt.com/products/morrow-5?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
-      <category>ProductHunt</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.producthunt.com/products/morrow-5?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
-    </item>
-    <item>
-      <title>Postproxy Ads</title>
-      <link>https://www.producthunt.com/products/postproxy?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
-      <description>O Postproxy Ads gerencia campanhas pagas em múltiplas redes sociais por meio de uma única API. A ferramenta permite criar anúncios e extrair métricas de desempenho usando agentes de inteligência artificial.
-
-Também em: https://www.producthunt.com/r/OHWNZRMZTTOK2V?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
-
-Também em: https://www.producthunt.com/products/postproxy?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
-      <category>ProductHunt</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.producthunt.com/products/postproxy?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
-    </item>
-    <item>
-      <title>Refgrow 3.0</title>
-      <link>https://www.producthunt.com/products/refgrow?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
-      <description>O Refgrow insere programas de indicação diretamente dentro do produto da empresa. A integração com o Claude permite que agentes instalem o widget e configurem comissões.
-
-Também em: https://www.producthunt.com/r/2UZVKX2AKRSCQV?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
-
-Também em: https://www.producthunt.com/products/refgrow?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
-      <category>ProductHunt</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.producthunt.com/products/refgrow?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
-    </item>
-    <item>
-      <title>Cruise</title>
-      <link>https://www.producthunt.com/products/cruise-2?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
-      <description>O Cruise automatiza o fluxo de desenvolvimento de software desde a tarefa até o pull request revisado. Cada fase utiliza sessões de ferramentas como Claude Code e Codex.
-
-Também em: https://www.producthunt.com/r/KPQH2FXRDP3S4Z?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
-
-Também em: https://www.producthunt.com/products/cruise-2?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
-      <category>ProductHunt</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.producthunt.com/products/cruise-2?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
-    </item>
-    <item>
-      <title>JetBrains Air in IDEs</title>
-      <link>https://www.producthunt.com/products/jetbrains?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
-      <description>O Air in IDEs da JetBrains integra agentes de codificação e assinaturas existentes diretamente no ambiente de desenvolvimento.
-
-Também em: https://www.producthunt.com/r/S4TQJMN6ILU73N?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
-
-Também em: https://www.producthunt.com/products/jetbrains?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
-      <category>ProductHunt</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.producthunt.com/products/jetbrains?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
-    </item>
-    <item>
-      <title>Alesia</title>
-      <link>https://www.producthunt.com/products/alesia?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
-      <description>O Alesia funciona como um firewall de inteligência artificial executado localmente no dispositivo. A ferramenta bloqueia comandos perigosos de agentes e mascara dados sensíveis antes do envio.
-
-Também em: https://www.producthunt.com/r/NRP5DRSHMAWMWE?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
-
-Também em: https://www.producthunt.com/products/alesia?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
-      <category>ProductHunt</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.producthunt.com/products/alesia?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
-    </item>
-    <item>
-      <title>Miga</title>
-      <link>https://www.producthunt.com/products/miga?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
-      <description>O Miga converte vídeos de culinária do TikTok, Instagram e YouTube em receitas estruturadas com ingredientes e etapas. A ferramenta gera listas de compras automáticas para iPhone.
-
-Também em: https://www.producthunt.com/r/CETBD37PJ5LZRX?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
-
-Também em: https://www.producthunt.com/products/miga?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
-      <category>ProductHunt</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.producthunt.com/products/miga?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
-    </item>
-    <item>
-      <title>Virtual Audio Cable</title>
-      <link>https://www.producthunt.com/products/virtual-audio-cable?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
-      <description>O Virtual Audio Cable conecta aplicativos de áudio no Windows para compartilhamento de som em tempo real. O sistema suporta múltiplos cabos virtuais para transferências sem perdas e com baixa latência.
-
-Também em: https://www.producthunt.com/r/XLMBQW72KVQ7FA?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
-
-Também em: https://www.producthunt.com/products/virtual-audio-cable?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
-      <category>ProductHunt</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.producthunt.com/products/virtual-audio-cable?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
-    </item>
-    <item>
-      <title>Xtensio for Claude and ChatGPT</title>
-      <link>https://www.producthunt.com/products/xtensio?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</link>
-      <description>O Xtensio conecta o Claude e o ChatGPT por meio de um servidor MCP para pesquisar, escrever e desenhar materiais personalizados. A equipe e os clientes podem editar os documentos gerados em tempo real através de um link.
-
-Também em: https://www.producthunt.com/r/CU4YA2ADPPZ4JZ?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29
-
-Também em: https://www.producthunt.com/products/xtensio?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</description>
-      <category>ProductHunt</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.producthunt.com/products/xtensio?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29</guid>
-    </item>
-    <item>
-      <title>Perplexity constrói e protege busca de IA com Codex e Daybreak</title>
-      <link>https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</link>
-      <description>Os usuários da Perplexity concluem tarefas complexas com GPT-6 Astra e GPT-6 Sol. Os engenheiros da empresa utilizam Codex e Daybreak.
-
-Publicado em 08/12/2026</description>
-      <category>RSS</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</guid>
-    </item>
-    <item>
-      <title>Millennium expande acesso a modelos e expertise da OpenAI</title>
-      <link>https://openai.com/index/millennium-expands-openai-access</link>
-      <description>A Millennium amplia o acesso ao ChatGPT e ao Codex em um acordo de vários anos. Engenheiros da OpenAI continuam colaborando com as equipes da empresa.
-
-Publicado em 08/12/2026</description>
-      <category>RSS</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/millennium-expands-openai-access</guid>
-    </item>
-    <item>
-      <title>SSH pós-quântico no Hub</title>
-      <link>https://huggingface.co/blog/ssh-post-quantum</link>
-      <description>Implementação de SSH pós-quântico disponível no Hugging Face Hub.
-
-Publicado em 08/12/2026</description>
-      <category>RSS</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/blog/ssh-post-quantum</guid>
-    </item>
-    <item>
-      <title>Quiver estreia leitor de notícias que usa IA para organizar artigos por tópico</title>
-      <link>https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/</link>
-      <description>O Quiver lança um leitor de notícias baseado em inteligência artificial para categorizar artigos por assunto.
-
-Publicado em 08/12/2026</description>
-      <category>RSS</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/</guid>
-    </item>
-    <item>
-      <title>Canva lança Cora, um novo assistente de IA, após demissões e desaceleração do crescimento</title>
-      <link>https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/</link>
-      <description>O Canva apresenta o assistente Cora após cortes de pessoal e redução no ritmo de expansão.
-
-Publicado em 08/12/2026</description>
-      <category>RSS</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/</guid>
-    </item>
-    <item>
-      <title>EUA acusam três homens de desviarem GPUs da Nvidia para venda à Megaspeed</title>
-      <link>https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/</link>
-      <description>O governo americano processa três indivíduos pelo desvio de unidades de processamento gráfico da Nvidia destinadas à revenda para a Megaspeed.
-
-Publicado em 08/12/2026</description>
-      <category>RSS</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/</guid>
-    </item>
-    <item>
-      <title>Nano Banana 3 da Google adiciona camadas para concorrer na edição profissional de imagens</title>
-      <link>https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/</link>
-      <description>A Google atualiza seu modelo de imagem com suporte a edição não destrutiva baseada em camadas.
-
-Publicado em 08/12/2026</description>
-      <category>RSS</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/</guid>
-    </item>
-    <item>
-      <title>Nori lança agente de IA para ajudar famílias a gerenciarem a rotina</title>
-      <link>https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/</link>
-      <description>A Nori introduz um agente de inteligência artificial voltado para a organização doméstica.
-
-Publicado em 08/12/2026</description>
-      <category>RSS</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/</guid>
-    </item>
-    <item>
-      <title>Nvidia continua descobrindo desvio de chips através de jornalistas</title>
-      <link>https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/</link>
-      <description>A fabricante de chips toma conhecimento de esquemas de desvio de hardware por meio de reportagens investigativas.
-
-Publicado em 08/12/2026</description>
-      <category>RSS</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/</guid>
-    </item>
-    <item>
-      <title>Roblox traz sua ferramenta de criação de jogos por IA, Build, para os EUA</title>
-      <link>https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/</link>
-      <description>A plataforma Roblox expande a disponibilidade de sua ferramenta de geração de jogos via IA para o mercado norte-americano.
-
-Publicado em 08/12/2026</description>
-      <category>RSS</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/</guid>
-    </item>
-    <item>
-      <title>The New York Times processa SpaceXAI por suposto treinamento do Grok com material protegido por direitos autorais</title>
-      <link>https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/</link>
-      <description>O jornal processa a SpaceXAI pelo uso não autorizado de seus artigos no treinamento do modelo Grok.
-
-Publicado em 08/12/2026</description>
-      <category>RSS</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/</guid>
-    </item>
-    <item>
-      <title>Startup de pedidos de comida nativa de IA Bites, cofundada por ex-executivo do Grubhub, capta US$ 6 milhões</title>
-      <link>https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/</link>
-      <description>A Bites obtém financiamento de seis milhões de dólares para sua plataforma de pedidos de refeições baseada em IA.
-
-Publicado em 08/12/2026</description>
-      <category>RSS</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/</guid>
-    </item>
-    <item>
-      <title>Inco AI quer acelerar inferência de IA usando agentes de IA</title>
-      <link>https://techcrunch.com/2026/12/08/inco-ai-want-to-speed-up-ai-inference-using-agents/</link>
-      <description>A Inco AI desenvolve uma abordagem baseada em agentes para otimizar o desempenho de inferência.
-
-Publicado em 08/12/2026</description>
-      <category>RSS</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/inco-ai-want-to-speed-up-ai-inference-using-agents/</guid>
-    </item>
-    <item>
-      <title>Instinct e DoorDash fecham parceria para entregas lideradas por agentes</title>
-      <link>https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/</link>
-      <description>As empresas combinam sistemas de agentes autônomos com a infraestrutura de entrega da DoorDash.</description>
-      <category>RSS</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/</guid>
-    </item>
-    <item>
-      <title>Acordo secreto entre Nvidia e reguladores de Pequim ajudou laboratórios chineses de IA a alcançarem concorrentes</title>
-      <link>https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</link>
-      <description>Termos confidenciais entre a Nvidia e autoridades chinesas viabilizaram avanços para os laboratórios locais de inteligência artificial.</description>
-      <category>RSS</category>
-      <pubDate>Tue, 08 Dec 2026 21:58:00 +0000</pubDate>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</guid>
-    </item>
-    <item>
-      <title>omlx</title>
-      <link>https://github.com/jundot/omlx</link>
-      <description>Servidor de inferência de LLM com loteamento contínuo e cache em SSD para Apple Silicon — gerenciado a partir da barra de menus do macOS
-
-25.043 estrelas · Python</description>
-      <category>GitHubTrending</category>
-      <pubDate>Tue, 08 Dec 2026 03:45:00 +0000</pubDate>
-      <guid isPermaLink="true">https://github.com/jundot/omlx</guid>
-    </item>
-    <item>
-      <title>sculta</title>
-      <link>https://github.com/wrong-nebula/sculta</link>
-      <description>Uma reescrita de 1.2 MB em puro Rust do Blender sem interface grafica criado para agentes de IA — motor de modelagem 3D B-rep, CLI e servidor MCP
-
-12.935 estrelas · Rust</description>
-      <category>GitHubTrending</category>
-      <pubDate>Tue, 08 Dec 2026 03:45:00 +0000</pubDate>
-      <guid isPermaLink="true">https://github.com/wrong-nebula/sculta</guid>
-    </item>
-    <item>
-      <title>icm-architect</title>
-      <link>https://github.com/RinDig/icm-architect</link>
-      <description>Habilidade do Agent: projete qualquer processo, ideia ou problema em um workspace do ICM (estrutura de pastas como arquitetura do agent) ou reestruture uma pasta existente em um
-
-9.061 estrelas · Python</description>
-      <category>GitHubTrending</category>
-      <pubDate>Tue, 08 Dec 2026 03:45:00 +0000</pubDate>
-      <guid isPermaLink="true">https://github.com/RinDig/icm-architect</guid>
-    </item>
-    <item>
-      <title>FreeHand</title>
-      <link>https://github.com/microsoft/FreeHand</link>
-      <description>Um ambiente para agentes que deixa as decisoes para o modelo: uma ferramenta bash, um prompt de cerca de 200 palavras, um contexto que o modelo gerencia sozinho e um medidor de contexto, custo e tempo. Fluxos de trabalho pre-definidos ajudam modelos mais fracos, mas atrapalham os de ponta; com modelos de ponta, o Freehand e melhor, mais barato e mais rapido do que os ambientes tradicionais.
-
-6.171 estrelas · Python</description>
-      <category>GitHubTrending</category>
-      <pubDate>Tue, 08 Dec 2026 03:45:00 +0000</pubDate>
-      <guid isPermaLink="true">https://github.com/microsoft/FreeHand</guid>
-    </item>
-    <item>
-      <title>basalt</title>
-      <link>https://github.com/jesdga95/basalt</link>
-      <description>Motor de inferência local otimizado para o NVIDIA Blackwell
-
-4.117 estrelas · C++</description>
-      <category>GitHubTrending</category>
-      <pubDate>Tue, 08 Dec 2026 03:45:00 +0000</pubDate>
-      <guid isPermaLink="true">https://github.com/jesdga95/basalt</guid>
-    </item>
-    <item>
-      <title>wacrm</title>
-      <link>https://github.com/ArnasDon/wacrm</link>
-      <description>Template de CRM auto-hospedável para o WhatsApp — caixa de entrada compartilhada, contatos, funis de vendas, transmissões e automações sem código. Faça um fork, personalize com sua marca, hospede.
-
-3.852 estrelas · TypeScript</description>
-      <category>GitHubTrending</category>
-      <pubDate>Tue, 08 Dec 2026 03:45:00 +0000</pubDate>
-      <guid isPermaLink="true">https://github.com/ArnasDon/wacrm</guid>
-    </item>
-    <item>
-      <title>formal-papers</title>
-      <link>https://github.com/google-deepmind/formal-papers</link>
-      <description>Colecao aberta de formalizacoes matematicas e de ciencia da computacao verificadas por maquina em Lean 4
-
-1.295 estrelas · Lean</description>
-      <category>GitHubTrending</category>
-      <pubDate>Tue, 08 Dec 2026 03:45:00 +0000</pubDate>
-      <guid isPermaLink="true">https://github.com/google-deepmind/formal-papers</guid>
-    </item>
-    <item>
-      <title>openfoodfacts-server</title>
-      <link>https://github.com/openfoodfacts/openfoodfacts-server</link>
-      <description>Banco de dados Open Food Facts, servidor de API e interface web - codificadores de 🐪🦋 Perl, CSS e JS sao bem-vindos 😊 Para ajudar em Python, veja Robotoff ou taxonomy-editor
-
-1.222 estrelas · HTML</description>
-      <category>GitHubTrending</category>
-      <pubDate>Tue, 08 Dec 2026 03:45:00 +0000</pubDate>
-      <guid isPermaLink="true">https://github.com/openfoodfacts/openfoodfacts-server</guid>
-    </item>
-    <item>
-      <title>FyroDB</title>
-      <link>https://github.com/Rana718/FyroDB</link>
-      <description>Armazenamento KV em memoria compativel com Redis extremamente rapido e proxy de cache PostgreSQL escrito em Rust. Cache de consultas sub-microssegundo, busca vetorial e substituicao direta para o Redis.
-
-220 estrelas · Rust</description>
-      <category>GitHubTrending</category>
-      <pubDate>Tue, 08 Dec 2026 03:45:00 +0000</pubDate>
-      <guid isPermaLink="true">https://github.com/Rana718/FyroDB</guid>
-    </item>
-    <item>
-      <title>OpenBar</title>
-      <link>https://github.com/wrr-studio/OpenBar</link>
-      <description>A Dynamic Island para seus agentes de IA. Claude Code, Codex e mais no entalhe do seu Mac, alem de um kit de ferramentas completo na barra de menus.
-
-63 estrelas · Swift</description>
-      <category>GitHubTrending</category>
-      <pubDate>Tue, 08 Dec 2026 03:45:00 +0000</pubDate>
-      <guid isPermaLink="true">https://github.com/wrr-studio/OpenBar</guid>
-    </item>
-    <item>
-      <title>ssd-sentinel</title>
-      <link>https://github.com/yuefdev/ssd-sentinel</link>
-      <description>Monitoramento gratuito e de codigo aberto de saude de SSD e HDD, diagnosticos SMART, teste de benchmark de disco e recuperacao de arquivos NTFS para Windows. Uma alternativa ao CrystalDiskInfo e Hard Disk Sentinel.
-
-56 estrelas · Rust</description>
-      <category>GitHubTrending</category>
-      <pubDate>Tue, 08 Dec 2026 03:45:00 +0000</pubDate>
-      <guid isPermaLink="true">https://github.com/yuefdev/ssd-sentinel</guid>
-    </item>
-    <item>
-      <title>gophony</title>
-      <link>https://github.com/ChengAoShen/gophony</link>
-      <description>O aplicativo nativo de desktop que o YouTube Music nunca teve. Renderizado por GPU, ~20 MB, zero Electron.
-
-15 estrelas · Go</description>
-      <category>GitHubTrending</category>
-      <pubDate>Tue, 08 Dec 2026 03:45:00 +0000</pubDate>
-      <guid isPermaLink="true">https://github.com/ChengAoShen/gophony</guid>
-    </item>
-    <item>
-      <title>kagan</title>
-      <link>https://github.com/kagan-sh/kagan</link>
-      <description>Execute Claude Code, Codex e outros agentes de codificacao em paralelo. Um worktree do git por thread, com o terminal e revisao de diff em uma janela.
-
-10 estrelas · Rust</description>
-      <category>GitHubTrending</category>
-      <pubDate>Tue, 08 Dec 2026 03:45:00 +0000</pubDate>
-      <guid isPermaLink="true">https://github.com/kagan-sh/kagan</guid>
-    </item>
-    <item>
-      <title>heres</title>
-      <link>https://github.com/trenchrun/heres</link>
-      <description>Um cliente Git leve para macOS, feito para trabalhar ao lado de agentes de codificacao de IA: worktrees, notas de agentes e revisoes de diff.
-
-7 estrelas · Swift</description>
-      <category>GitHubTrending</category>
-      <pubDate>Tue, 08 Dec 2026 03:45:00 +0000</pubDate>
-      <guid isPermaLink="true">https://github.com/trenchrun/heres</guid>
-    </item>
-    <item>
-      <title>keel</title>
-      <link>https://github.com/OyadotAI/keel</link>
-      <description>Oya Factory: um aplicativo de desktop para macOS, Windows e Linux que executa Claude Code, Codex, Antigravity e OpenCode lado a lado com uma equipe completa de agentes (PM, designer, principal, revisor, seguranca, QA) em cada requisicao.
-
-7 estrelas · Rust</description>
-      <category>GitHubTrending</category>
-      <pubDate>Tue, 08 Dec 2026 03:45:00 +0000</pubDate>
-      <guid isPermaLink="true">https://github.com/OyadotAI/keel</guid>
-    </item>
-    <item>
-      <title>MiniMax Sparse Attention 2: Modelagem de Longo Contexto Eficiente em Hardware em Escala de Fronteira</title>
-      <link>https://huggingface.co/papers/2612.07395</link>
-      <description>Publicado em 04/12/2026</description>
-      <category>HuggingFacePapers</category>
-      <pubDate>Mon, 07 Dec 2026 23:53:00 +0000</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.07395</guid>
-    </item>
-    <item>
-      <title>PokéWorld: Treinando Modelos de Mundo de Vídeo para um Jogo de Interpretação de Papéis de Longas Horas</title>
-      <link>https://huggingface.co/papers/2612.07628</link>
-      <description>Publicado em 04/12/2026</description>
-      <category>HuggingFacePapers</category>
-      <pubDate>Mon, 07 Dec 2026 23:53:00 +0000</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.07628</guid>
-    </item>
-    <item>
-      <title>CodeV: Domando a Geração de Vídeo via Codificação Baseada em Agentes</title>
-      <link>https://huggingface.co/papers/2612.07890</link>
-      <description>Publicado em 04/12/2026</description>
-      <category>HuggingFacePapers</category>
-      <pubDate>Mon, 07 Dec 2026 23:53:00 +0000</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.07890</guid>
-    </item>
-    <item>
-      <title>CoRe: Aprendendo Conjuntamente Representações Contextuais para Compreensão e Geração</title>
-      <link>https://huggingface.co/papers/2611.31397</link>
-      <description>Publicado em 23/11/2026</description>
-      <category>HuggingFacePapers</category>
-      <pubDate>Mon, 07 Dec 2026 23:53:00 +0000</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/papers/2611.31397</guid>
-    </item>
-    <item>
-      <title>Rumo a Modelos de Mundo Social: Histórias Emergentes e Mundos Cinematográficos Jogáveis</title>
-      <link>https://huggingface.co/papers/2611.35062</link>
-      <description>Publicado em 25/11/2026</description>
-      <category>HuggingFacePapers</category>
-      <pubDate>Mon, 07 Dec 2026 23:53:00 +0000</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/papers/2611.35062</guid>
-    </item>
-    <item>
-      <title>Evolução dos agentes de voz</title>
-      <link>https://www.youtube.com/watch?v=iuVLXY4x9ic</link>
-      <description>OpenAI
-
-Demonstração da evolução dos agentes de voz.</description>
-      <category>Youtube</category>
-      <pubDate>Mon, 07 Dec 2026 23:53:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=iuVLXY4x9ic</guid>
-    </item>
-    <item>
-      <title>Conheça o GPT-Live</title>
-      <link>https://www.youtube.com/watch?v=87DwPZhcdTQ</link>
-      <description>OpenAI
-
-Apresentação oficial do GPT-Live.</description>
-      <category>Youtube</category>
-      <pubDate>Mon, 07 Dec 2026 23:53:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=87DwPZhcdTQ</guid>
     </item>
   </channel>
 </rss>

@@ -1,8 +1,86 @@
 {
   "category": "Arxiv",
-  "updated_at": "2026-12-08 21:58 UTC",
+  "updated_at": "2026-12-10 00:58 UTC",
   "pending": false,
   "items": [
+    {
+      "title": "Treinamento de Modelos de Linguagem para Orquestrar a Própria Exploração",
+      "links": [
+        "https://arxiv.org/abs/2612.13552"
+      ],
+      "summary": "Cadeias longas de pensamento sofrem contração de exploração, onde mais computação é gasta refinando abordagens já testadas. O LOrE treina um modelo orquestrador em duas etapas para coordenar agentes paralelos.",
+      "authors": [
+        "Ian Wu",
+        "Yuxiao Qu",
+        "Amrith Setlur",
+        "Shilun Li",
+        "Xuandi Ren",
+        "Satyaki Chakraborty",
+        "Venkatesan Guruswami",
+        "Aviral Kumar"
+      ],
+      "published_at": "2026-12-08",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Escalonamento de Modelos de Linguagem em Loop: Regularização e Eficiência em Profundidade",
+      "links": [
+        "https://arxiv.org/abs/2612.13385"
+      ],
+      "summary": "O looping com compartilhamento de pesos foi escalado para um modelo de mistura de especialistas com 700 bilhões de parâmetros. Uma segunda passagem com amarrações de especialistas adiciona apenas 0,74 por cento de parâmetros e supera modelos não em loop.",
+      "authors": [
+        "Boyi Zeng",
+        "Jianyu Wei",
+        "Bo Yang",
+        "Zekang Li",
+        "Shijie Cao",
+        "Zhouhan Lin",
+        "Fuli Luo"
+      ],
+      "published_at": "2026-12-08",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Muitos Sites, Portas Ricas: Escalonamento de LLMs com Incorporações de N-gramas por Camada",
+      "links": [
+        "https://arxiv.org/abs/2612.13575"
+      ],
+      "summary": "O PLE de n-gramas indexa tabelas de incorporação por n-gramas locais e as lê em várias camadas por meio de portas dependentes de contexto. A técnica melhora a média em 11 tarefas em um modelo base de 1 bilhão de parâmetros.",
+      "authors": [
+        "David Tarjan"
+      ],
+      "published_at": "2026-12-08",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "AI4Sci-Bench: Tarefas Científicas de Ponta a Ponta para Agentes de IA",
+      "links": [
+        "https://arxiv.org/abs/2612.13502"
+      ],
+      "summary": "Um conjunto de 100 tarefas de análise científica foi criado com verificação automatizada contra referências fechadas. O melhor modelo de fronteira aprovou apenas 24,3 por cento das tentativas únicas, isolando o raciocínio científico como gargalo.",
+      "authors": [
+        "Guangze Luo",
+        "Weijun Luo",
+        "Ying Wang",
+        "Rui Duan"
+      ],
+      "published_at": "2026-12-08",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Recuperação, Transferência e Esquecimento com Destilação Baseada em Política",
+      "links": [
+        "https://arxiv.org/abs/2612.13544"
+      ],
+      "summary": "Um estudo sistemático avaliou a destilação em duas famílias de modelos e três domínios. Os estudantes recuperam mais de 95 por cento da experiência do professor, transferem parte dela para domínios não vistos e não mostram esquecimento sistemático.",
+      "authors": [
+        "Ashutosh Adhikari",
+        "Florian Strub",
+        "Tom Hosking"
+      ],
+      "published_at": "2026-12-08",
+      "date": "2026-12-09"
+    },
     {
       "title": "MiniMax-M4: Escalando a Inteligencia de Modelo sob Restricoes de Computacao",
       "links": [

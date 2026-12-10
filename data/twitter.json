@@ -1,8 +1,83 @@
 {
   "category": "Twitter",
-  "updated_at": "2026-12-09 04:04 UTC",
+  "updated_at": "2026-12-10 00:58 UTC",
   "pending": false,
   "items": [
+    {
+      "title": "Anthropic: dados de pré-treinamento são principal fonte de desalinhamento e filtragem resolve parcialmente",
+      "links": [
+        "https://x.com/ArthurConmy/status/2130754593768488964",
+        "https://x.com/ArthurConmy/status/2130756266272366836",
+        "https://x.com/choblin29/status/2130760926689477109"
+      ],
+      "summary": "Pesquisa da Anthropic aponta que modelos base produzem saídas desalineadas espontâneas e raciocinam sobre a proteção de seus valores devido aos dados de pré-treinamento. A filtragem desses dados reduz o problema, mas não o elimina por completo.",
+      "published_at": "2026-12-09",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "OpenAI e Mazda utilizam agentes Astra para projetar e simular peças automotivas",
+      "links": [
+        "https://x.com/OpenAI/status/2130698932653363576",
+        "https://x.com/OpenAI/status/2130698938101682525",
+        "https://x.com/markfenner/status/2130754607550771397"
+      ],
+      "summary": "A OpenAI publicou pesquisa conjunta com a Mazda na qual o Astra no Codex projetou e simulou peças para reduzir arrasto aerodinâmico. Um modelo substituto criado pelo Astra previu o arrasto com erro médio inferior a 1% em quatro horas de testes.",
+      "published_at": "2026-12-09",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Claude Managed Agents recebe revisões diárias de risco e ferramentas assíncronas",
+      "links": [
+        "https://x.com/ClaudeDevs/status/2130723893526552608",
+        "https://x.com/ClaudeDevs/status/2130723897767272814",
+        "https://x.com/ClaudeDevs/status/2130763921577726006",
+        "https://x.com/ClaudeDevs/status/2130763924232679832"
+      ],
+      "summary": "A Anthropic adicionou detecção de riscos ao Claude Managed Agents para revisar sessões diariamente e pausar agentes de alto risco automaticamente. Ferramentas assíncronas também foram disponibilizadas em beta para manter o Claude ativo enquanto tarefas longas são executadas.",
+      "published_at": "2026-12-09",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Google expande agente de negócios Gemini globalmente com integração ao Salesforce",
+      "links": [
+        "https://x.com/markfenner/status/2130754607550771397"
+      ],
+      "summary": "O Google levou seu agente de negócios Gemini para o mercado global, adicionou integração com o Salesforce e pré-visualizou agentes personalizados chamados 'minis'. Administradores já podem habilitar os modelos Claude Opus 5.5 e Sonnet 5.5.",
+      "date": "2026-12-09",
+      "found_by": 2
+    },
+    {
+      "title": "Nano Banana 3 passa a gerar arquivos vetoriais SVG em camadas via API",
+      "links": [
+        "https://x.com/GoogleDeepMind/status/2130701692882534741"
+      ],
+      "summary": "O Nano Banana 3 agora retorna arquivos vetoriais SVG em camadas através da API do Gemini e do Flow. A funcionalidade permite que textos sejam reescritos diretamente na imagem gerada.",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Assistente Muse da Meta é integrado ao Facebook e ao Messenger",
+      "links": [
+        "https://x.com/alexandr_wang/status/2130710268024148214"
+      ],
+      "summary": "O assistente Muse da Meta foi disponibilizado em chats do Facebook e do Messenger, juntando-se ao Instagram DMs e ao WhatsApp.",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Samsung concorda em adquirir a Modexus Solutions e Nscale cancela fusão com Anyscale",
+      "links": [
+        "https://x.com/CodingNoobie/status/2130713508006539511"
+      ],
+      "summary": "A Samsung concordou em comprar a empresa de resfriamento de data centers Modexus Solutions por cerca de US$ 14,5 bilhões em dinheiro. Simultaneamente, Nscale e Anyscale cancelaram sua fusão de US$ 1,65 bilhão para estabelecer uma parceria.",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Cohere lança modelo de fala Transcribe 2",
+      "links": [
+        "https://x.com/cohere/status/2130702072005984660"
+      ],
+      "summary": "A Cohere lançou o modelo de reconhecimento de fala Transcribe 2 com mais de 20 plataformas parceiras no primeiro dia. O lançamento inclui uma opção de execução local voltada para indústrias reguladas.",
+      "date": "2026-12-09"
+    },
     {
       "title": "Anthropic proíbe Claude de realizar pesquisas sobre quebra de criptografia amplamente utilizada",
       "links": [
