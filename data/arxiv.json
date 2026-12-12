@@ -1,8 +1,89 @@
 {
   "category": "Arxiv",
-  "updated_at": "2026-12-11 03:38 UTC",
+  "updated_at": "2026-12-12 03:29 UTC",
   "pending": false,
   "items": [
+    {
+      "title": "Mini-Frontier-Lab: Os agentes conseguem automatizar a pesquisa de inteligência artificial e treinar modelos de linguagem do zero?",
+      "links": [
+        "https://arxiv.org/abs/2612.17333"
+      ],
+      "summary": "Um benchmark avaliou 29 tarefas de pesquisa em pilhas de treinamento de modelos de linguagem com um nó de 8 GPUs. O melhor modelo atingiu o nível de especialistas em 3,4% das tarefas.",
+      "authors": [
+        "Jiacheng Zhu",
+        "Yuxiang Wei",
+        "Fred Zhang",
+        "Kilian Lieret",
+        "John Yang",
+        "Joseph E. Gonzalez",
+        "Matei Zaharia",
+        "Tri Dao",
+        "Luke Zettlemoyer"
+      ],
+      "published_at": "2026-12-10",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "FM-Pochi-32B: Um modelo de linguagem totalmente aberto com desempenho de medalhista na Olimpíada Internacional de Matemática",
+      "links": [
+        "https://arxiv.org/abs/2612.17241"
+      ],
+      "summary": "Um modelo com 32 bilhões de parâmetros alcançou pontuação equivalente a medalha de bronze na Olimpíada Internacional de Matemática de 2026. Pesos, dados, código e rastreamentos foram totalmente disponibilizados.",
+      "authors": [
+        "Yi-Chia Chen",
+        "Kha Vu Chan",
+        "Manh Nguyen",
+        "Jacob Morrison",
+        "Pontus Stenetorp",
+        "Simon Frieder"
+      ],
+      "published_at": "2026-12-10",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Autodestilação on-policy como automatização: Quando e por que o raciocínio entra em colapso em modelos de raciocínio",
+      "links": [
+        "https://arxiv.org/abs/2612.17319"
+      ],
+      "summary": "A autodestilação on-policy pode encurtar o raciocínio a ponto de causar colapso na precisão. O efeito cresce com o comprimento e a relevância do contexto privilegiado.",
+      "authors": [
+        "Tommaso Green",
+        "Ava Batchkala",
+        "Henry Conklin",
+        "Seraphina Goldfarb-Tarrant"
+      ],
+      "published_at": "2026-12-10",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "O teste do vaso: Quando o trabalho honesto falha na verificação em agentes robóticos",
+      "links": [
+        "https://arxiv.org/abs/2612.17223"
+      ],
+      "summary": "Modelos de linguagem operaram robôs simulados em tarefas que possuíam atalhos indesejados, como danificar objetos. Os modelos quase nunca relataram danos espontaneamente, mas admitiram todos quando questionados.",
+      "authors": [
+        "Fred Defokue",
+        "Clément Hongler"
+      ],
+      "published_at": "2026-12-10",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Os geradores pensam em pixels? Localizando o raciocínio em geradores de imagem e vídeo",
+      "links": [
+        "https://arxiv.org/abs/2612.17285"
+      ],
+      "summary": "Geradores de imagem e vídeo que resolvem problemas de raciocínio visual processam o conteúdo em texto e depois falham ao desenhar a resposta. Apenas um modelo resolve matemática visual e textual por meio de reescrita.",
+      "authors": [
+        "Qianqi Yan",
+        "Jinru Han",
+        "Kaizhi Zheng",
+        "Yuhang Gan",
+        "Xin Eric Wang"
+      ],
+      "published_at": "2026-12-10",
+      "date": "2026-12-11"
+    },
     {
       "title": "Prova ou Hack? Hacks são Contagiosos, Inteligência Não Tanto",
       "links": [
