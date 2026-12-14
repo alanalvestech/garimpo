@@ -1,8 +1,38 @@
 {
   "category": "Arxiv",
-  "updated_at": "2026-12-12 03:29 UTC",
+  "updated_at": "2026-12-14 02:01 UTC",
   "pending": false,
   "items": [
+    {
+      "title": "Memória fixa e contexto longo: campos de gravidade semântica para modelos de linguagem sem modificações",
+      "links": [
+        "https://arxiv.org/abs/2612.17084"
+      ],
+      "summary": "Uma técnica substitui o cache KV por um campo de tamanho fixo em memória aliado a uma memória secundária em disco. O método mantém o contexto operacional em contextos longos sem exigir novo treinamento do modelo.",
+      "authors": [
+        "Curtis Siemens"
+      ],
+      "published_at": "2026-12-10",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "LoopExit: saída antecipada de preenchimento com compartilhamento de cache para transformadores em loop",
+      "links": [
+        "https://arxiv.org/abs/2612.17080"
+      ],
+      "summary": "O método encerra a fase de preenchimento na metade em transformadores com blocos compartilhados e compartilha o cache KV intermediário. A abordagem reduz pela metade o custo computacional e o consumo de memória KV sem alterar os parâmetros.",
+      "authors": [
+        "Jiayu Qin",
+        "Shipeng Bai",
+        "You Wu",
+        "Hong Liu",
+        "Xili Wang",
+        "Jianchao Tan",
+        "Xunliang Cai"
+      ],
+      "published_at": "2026-12-10",
+      "date": "2026-12-13"
+    },
     {
       "title": "Mini-Frontier-Lab: Os agentes conseguem automatizar a pesquisa de inteligência artificial e treinar modelos de linguagem do zero?",
       "links": [
