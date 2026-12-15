@@ -1,8 +1,83 @@
 {
   "category": "Arxiv",
-  "updated_at": "2026-12-14 02:01 UTC",
+  "updated_at": "2026-12-15 07:46 UTC",
   "pending": false,
   "items": [
+    {
+      "title": "Qwen-Image-2.1: Um Modelo de Fundação de Geração de Imagens Aberto, Geral, Rápido e Forte",
+      "links": [
+        "https://arxiv.org/abs/2612.18943"
+      ],
+      "summary": "Um único modelo aberto realiza geração de texto para imagem, edição de imagem única e múltipla, e geração transparente. Ele usa atenção causal de granularidade híbrida para acelerar a inferência com imagens de referência.",
+      "authors": [
+        "Shengming Yin",
+        "Zhening Liu",
+        "Ningyuan Tang",
+        "Dayiheng Liu",
+        "An Yang",
+        "Bo Zheng",
+        "Chenfei Wu"
+      ],
+      "published_at": "2026-12-11",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "A Cicatriz do RL: Ataque de Inferência de Memória para Modelos de Raciocínio",
+      "links": [
+        "https://arxiv.org/abs/2612.18954"
+      ],
+      "summary": "O pós-treinamento por aprendizado por reforço deixa rastros nas saídas geradas em vez de nos valores de perda. O método SCAR define 15 assinaturas para detectar se um prompt foi visto durante o treinamento.",
+      "authors": [
+        "Ilia Mahrooghi",
+        "Emmanuel Abbe",
+        "Antoine Bosselut"
+      ],
+      "published_at": "2026-12-11",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Olhar Sem Ver: O Posicionamento Visual Está Congelado no Prompt em Modelos Visuais-Linguísticos",
+      "links": [
+        "https://arxiv.org/abs/2612.18988"
+      ],
+      "summary": "O ganho de precisão da imagem é garantido quando apenas o prompt vê a imagem em modelos visuais-linguísticos. A remoção do cache KV da imagem após o prompt libera espaço de memória no momento da decodificação com perda mínima de precisão.",
+      "authors": [
+        "Mahyar Ghazanfari",
+        "Milad Heidari Sorkhehdizaj",
+        "Peng Wei"
+      ],
+      "published_at": "2026-12-11",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Contendo Enxames de IA Autônomos com Agentes Defensores",
+      "links": [
+        "https://arxiv.org/abs/2612.18956"
+      ],
+      "summary": "Agentes defensores implantados após um alerta reduzem o tempo em que uma máquina fica sob controle de um enxame invasor. O estudo avalia empiricamente o controle de IA após falhas nas salvaguardas.",
+      "authors": [
+        "Reworr",
+        "Sree Sharvesh",
+        "Sid Black",
+        "Asa Cooper Stickland"
+      ],
+      "published_at": "2026-12-11",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Resíduos de Múltiplos Fluxos Carregam Seu Próprio Viés",
+      "links": [
+        "https://arxiv.org/abs/2612.18878"
+      ],
+      "summary": "Modelos de linguagem residuais com portas múltiplas utilizam constantes de média de tokens que atuam como viés. Fornecer vieses explícitos ao modelo reduz a perda e diminui a dependência dessas constantes.",
+      "authors": [
+        "Zijing Wu",
+        "Bingchen Yao",
+        "Jing Li"
+      ],
+      "published_at": "2026-12-11",
+      "date": "2026-12-14"
+    },
     {
       "title": "Memória fixa e contexto longo: campos de gravidade semântica para modelos de linguagem sem modificações",
       "links": [
