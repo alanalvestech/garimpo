@@ -1,8 +1,84 @@
 {
   "category": "Arxiv",
-  "updated_at": "2026-12-16 04:47 UTC",
+  "updated_at": "2026-12-17 00:52 UTC",
   "pending": false,
   "items": [
+    {
+      "title": "Theta: Um Modelo de Fundação de Redes Neurais",
+      "links": [
+        "https://arxiv.org/abs/2612.25075"
+      ],
+      "summary": "O Theta é uma família de autoencoders transformer que comprime pesos de rede em um espaço latente. O modelo suporta embutimento, reconstrução, refinamento e otimização latente sem treinamento específico para tarefas.",
+      "authors": [
+        "Boris Knyazev",
+        "Urban Lutz",
+        "Damian Falk",
+        "Damian Borth"
+      ],
+      "published_at": "2026-12-15",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Agentes de IA com Memória Alcançam Melhoria Contínua em Ciência Biomédica",
+      "links": [
+        "https://arxiv.org/abs/2612.24873"
+      ],
+      "summary": "Os agentes DiME combinam um LLM congelado com uma memória externa que evolui através de experiência sem necessidade de rótulos de resposta correta. O sistema alcança melhoria de desempenho sem feedback de verdade de solo.",
+      "authors": [
+        "Chen Jin",
+        "Kexin Xu",
+        "Mihaela van der Schaar",
+        "Ryutaro Tanno",
+        "Philip Teare"
+      ],
+      "published_at": "2026-12-15",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Medindo Habilidades de IA para Ocultar e Detectar Ações Fora de Tarefa",
+      "links": [
+        "https://arxiv.org/abs/2612.25063"
+      ],
+      "summary": "O estudo avalia agentes e monitores em pares de tarefas para prever a capacidade de detecção de ações encobertas. A fronteira de monitoramento cresce de forma equivalente ou mais rápida que a fronteira dos agentes na maioria dos testes.",
+      "authors": [
+        "Neev Parikh",
+        "Bruce W. Lee",
+        "Thomas Broadley",
+        "Lawrence Chan",
+        "Elizabeth Barnes"
+      ],
+      "published_at": "2026-12-15",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Esquecer é Acessível Quando a Informação é Recuperável: SpillKV",
+      "links": [
+        "https://arxiv.org/abs/2612.24831"
+      ],
+      "summary": "O SpillKV é um projeto de memória de quatro camadas para LLMs que mantém o uso de memória da GPU constante enquanto espelha a transcrição completa como texto no host. O aprendizado por reforço ensina o modelo a decidir quando responder diretamente ou buscar na transcrição.",
+      "authors": [
+        "Yingming Mao",
+        "Siyuan Feng"
+      ],
+      "published_at": "2026-12-15",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "VisualReasoningGym: Datasets RLVR Adaptáveis e Verificáveis para Raciocínio Composicional",
+      "links": [
+        "https://arxiv.org/abs/2612.24740"
+      ],
+      "summary": "Datasets visuais estáticos são transformados em processos gerativos com programas de raciocínio paramétrico cuja dificuldade se adapta à fronteira de aprendizado. O treinamento multimodal resultante melhora a precisão em benchmarks externos.",
+      "authors": [
+        "Ashkan Mirzaei",
+        "Ximing Lu",
+        "Yejin Choi",
+        "Jan Kautz",
+        "David Acuna"
+      ],
+      "published_at": "2026-12-15",
+      "date": "2026-12-16"
+    },
     {
       "title": "Auditoria automatizada para expansão da fiscalização independente em empresas de IA de fronteira",
       "links": [
