@@ -1,8 +1,522 @@
 {
   "category": "GitHubTrending",
-  "updated_at": "2026-12-19 15:30 UTC",
+  "updated_at": "2026-12-20 15:43 UTC",
   "pending": false,
   "items": [
+    {
+      "title": "immich",
+      "links": [
+        "https://github.com/immich-app/immich"
+      ],
+      "stars": 122711,
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "summary": "Solução de alto desempenho auto-hospedada para gerenciamento de fotos e vídeos.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "hexstrike-ai",
+      "links": [
+        "https://github.com/0x4m4/hexstrike-ai"
+      ],
+      "stars": 16094,
+      "language": "Python",
+      "license": "MIT",
+      "summary": "HexStrike AI MCP Agents é um servidor MCP avançado que permite que agentes de IA (Claude, GPT, Copilot, etc.) executem autonomamente mais de 150 ferramentas de segurança cibernética para pentest automatizado, descoberta de vulnerabilidades, automação de bug bounty e pesquisa de segurança. Conecte perfeitamente LLMs a capacidades de segurança ofensiva do mundo real.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "openhaystack",
+      "links": [
+        "https://github.com/seemoo-lab/openhaystack"
+      ],
+      "stars": 15212,
+      "language": "Swift",
+      "license": "AGPL-3.0",
+      "summary": "Construa seus próprios 'AirTags' 🏷 hoje! Framework para rastrear dispositivos Bluetooth pessoais através da vasta rede Find My da Apple.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "anarlog",
+      "links": [
+        "https://github.com/fastrepl/anarlog"
+      ],
+      "stars": 11449,
+      "language": "Rust",
+      "license": "MIT",
+      "summary": "Bloco de notas de IA de código aberto e local para reuniões privadas. Sem bots, SQLite local, BYOK e alternativa nativa em Rust/GPUI ao Granola.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "GNM",
+      "links": [
+        "https://github.com/google/GNM"
+      ],
+      "stars": 3736,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "summary": "Um ecossistema aberto de modelos humanos paramétricos e pilhas de percepção, começando com o GNM Head.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "solid_cache",
+      "links": [
+        "https://github.com/rails/solid_cache"
+      ],
+      "stars": 1036,
+      "language": "Ruby",
+      "license": "MIT",
+      "summary": "Um ActiveSupport::Cache::Store respaldado por banco de dados",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "hackernews-TUI",
+      "links": [
+        "https://github.com/aome510/hackernews-TUI"
+      ],
+      "stars": 721,
+      "language": "Rust",
+      "license": "MIT",
+      "summary": "Uma interface de terminal para navegar no Hacker News",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "3uFPSync-iOS",
+      "links": [
+        "https://github.com/soci-art/3uFPSync-iOS"
+      ],
+      "stars": 533,
+      "language": "Swift",
+      "license": "MIT",
+      "summary": "Portado do projeto upstream 3uFPSync para instalar o LocalDevVPN permanentemente no iOS com loopback integrado; é necessário Wi-Fi durante a instalação e para conectar o loopback integrado.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "fish-lsp",
+      "links": [
+        "https://github.com/ndonfris/fish-lsp"
+      ],
+      "stars": 349,
+      "language": "TypeScript",
+      "license": "MIT",
+      "summary": "Implementação de LSP para a linguagem fish shell  🐠",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "contrib",
+      "links": [
+        "https://github.com/gofiber/contrib"
+      ],
+      "stars": 310,
+      "language": "Go",
+      "license": "MIT",
+      "summary": "Repositório para middlewares de terceiros com dependências",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "mcp",
+      "links": [
+        "https://github.com/magicuidesign/mcp"
+      ],
+      "stars": 236,
+      "language": "TypeScript",
+      "license": "MIT",
+      "summary": "Componentes Magic UI, pesquisáveis e instaláveis a partir do seu editor de IA.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "apple-health-ingester",
+      "links": [
+        "https://github.com/irvinlim/apple-health-ingester"
+      ],
+      "stars": 117,
+      "language": "Go",
+      "license": "MIT",
+      "summary": "Servidor HTTP para ingerir e armazenar dados do Apple Health do Health Auto Export para LocalFile, InfluxDB e muito mais",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "health-workbench",
+      "links": [
+        "https://github.com/notoriouslab/health-workbench"
+      ],
+      "stars": 100,
+      "language": "JavaScript",
+      "license": "MIT",
+      "summary": "Organize arquivos de download do Apple Health em um histórico de saúde familiar local acumulável, pesquisável e pronto para consultas médicas. Totalmente local, sem necessidade de conta e sem nuvem. App de desktop para macOS e Windows.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "open-health-sync",
+      "links": [
+        "https://github.com/soma-intelligence/open-health-sync"
+      ],
+      "stars": 94,
+      "language": "Go",
+      "license": "AGPL-3.0",
+      "summary": "Agregador de dados de saúde de código aberto e auto-hospedado: uma única API para Apple Health, Health Connect, Garmin, Oura, WHOOP, Fitbit, Withings, Dexcom e muito mais. REST, FHIR R4, Open mHealth, webhooks, CSV/Parquet e um servidor MCP somente leitura. Um binário em Go mais Postgres. AGPL-3.0.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "Apple-Health-Pro",
+      "links": [
+        "https://github.com/leecdiang/Apple-Health-Pro"
+      ],
+      "stars": 89,
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Uma ferramenta de nível de estúdio para extrair dados XML / ZIP do Apple Health em arquivos CSV organizados para análise de IA.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "InfraCanvas",
+      "links": [
+        "https://github.com/bytestrix/InfraCanvas"
+      ],
+      "stars": 89,
+      "language": "Go",
+      "license": "AGPL-3.0",
+      "summary": "Visualização de infraestrutura Docker e Kubernetes em tempo real: contêineres, pods, volumes e redes em um mapa visual. Sem VPN, sem portas de entrada.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "healthsync",
+      "links": [
+        "https://github.com/BRO3886/healthsync"
+      ],
+      "stars": 74,
+      "language": "Go",
+      "license": "MIT",
+      "summary": "Converta exportações do Apple Health em um banco de dados SQLite local. Consulte pela CLI, sirva via HTTP ou deixe agentes de IA consultarem seus dados de saúde",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "pilot",
+      "links": [
+        "https://github.com/banozz0/pilot"
+      ],
+      "stars": 31,
+      "language": "Swift",
+      "license": "MIT",
+      "summary": "Um app gratuito para Mac em vez de dez: um inicializador com IA, divisão de tela em áreas de trabalho, atalhos de tecla Hyper definidos ao clicar em uma tecla, personalização rápida com um clique para sua barra, dock, cursor e apps, além de histórico de área de transferência, ferramenta de recorte e conversor de arquivos. Código aberto, MIT.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "envdiff",
+      "links": [
+        "https://github.com/GBerghoff/envdiff"
+      ],
+      "stars": 26,
+      "language": "Go",
+      "license": "MIT",
+      "summary": "Ferramenta CLI para tirar snapshots e comparar ambientes, ajudando a encontrar as diferenças que importam",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "loong.nvim",
+      "links": [
+        "https://github.com/pyman666/loong.nvim"
+      ],
+      "stars": 21,
+      "language": "Lua",
+      "license": "MIT",
+      "summary": "Esquema de cores tradicional em estilo chinês Han",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "toca-race-driver-3",
+      "links": [
+        "https://github.com/PipeKnight/toca-race-driver-3"
+      ],
+      "stars": 14,
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Recompilação nativa experimental da versão de PlayStation 2 de TOCA Race Driver 3.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "wrc-rally-evolved",
+      "links": [
+        "https://github.com/PipeKnight/wrc-rally-evolved"
+      ],
+      "stars": 13,
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Recompilação nativa para Windows de WRC: Rally Evolved a partir do seu próprio disco de PlayStation 2.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "PinShell",
+      "links": [
+        "https://github.com/niyongsheng/PinShell"
+      ],
+      "stars": 12,
+      "language": "Swift",
+      "license": "Apache-2.0",
+      "summary": "interessante app para Mac voltado para agentes de IA",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "jtwingman",
+      "links": [
+        "https://github.com/JingtianWu/jtwingman"
+      ],
+      "stars": 11,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "summary": "Um JARVIS pessoal para o seu Mac. Fala, desenha em 3D ao vivo, usa seus aplicativos e trabalha enquanto você está ausente.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "sega-rally-2006",
+      "links": [
+        "https://github.com/PipeKnight/sega-rally-2006"
+      ],
+      "stars": 8,
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Inicializador de recompilação de Sega Rally 2006 para PS2 para o seu próprio disco",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "toca-race-driver-2",
+      "links": [
+        "https://github.com/PipeKnight/toca-race-driver-2"
+      ],
+      "stars": 7,
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Inicializador de recompilação nativa para TOCA Race Driver 2 no PlayStation 2",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "screen-capture-macos",
+      "links": [
+        "https://github.com/nasadunadu/screen-capture-macos"
+      ],
+      "stars": 5,
+      "language": "Swift",
+      "license": "Apache-2.0",
+      "summary": "Aplicativo nativo em Swift para macOS de captura de tela longa com suporte a rolagem inteligente e detecção de janelas (ScreenCaptureKit, Apple Notarized, 100% no dispositivo) · Ferramenta de captura de tela e captura longa com rolagem para Mac, nativa, gratuita e sem compras no app",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "r-racing-evolution",
+      "links": [
+        "https://github.com/PipeKnight/r-racing-evolution"
+      ],
+      "stars": 5,
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Inicializador de recompilação de R: Racing Evolution para PS2 para o seu próprio disco",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "SoloMiner",
+      "links": [
+        "https://github.com/thesolominer/SoloMiner"
+      ],
+      "stars": 5,
+      "language": "Java",
+      "license": "MIT",
+      "summary": "Minerador de Bitcoin solo de código aberto para Android: um bilhete de loteria real e honesto no seu telefone.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "rexphone",
+      "links": [
+        "https://github.com/lusor-ai/rexphone"
+      ],
+      "stars": 4,
+      "language": "JavaScript",
+      "license": "MIT",
+      "summary": "Painéis ao vivo para Android e iPhone dentro do Superlogical Rex no macOS.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "tokyo-xtreme-racer-drift",
+      "links": [
+        "https://github.com/PipeKnight/tokyo-xtreme-racer-drift"
+      ],
+      "stars": 4,
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Inicializador para Windows de Tokyo Xtreme Racer Drift. Compila localmente a partir da sua própria imagem de disco de PlayStation 2 usando ps2-native-recomp.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "aineo",
+      "links": [
+        "https://github.com/mathiasbrito/aineo"
+      ],
+      "stars": 4,
+      "language": "Lua",
+      "license": "MIT",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "tokyo-xtreme-racer-3",
+      "links": [
+        "https://github.com/PipeKnight/tokyo-xtreme-racer-3"
+      ],
+      "stars": 3,
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Inicializador para Windows de Tokyo Xtreme Racer 3. Compila localmente a partir da sua própria imagem de disco de PlayStation 2 usando ps2-native-recomp.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "tokyo-xtreme-racer-drift-2",
+      "links": [
+        "https://github.com/PipeKnight/tokyo-xtreme-racer-drift-2"
+      ],
+      "stars": 3,
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Inicializador para Windows de Tokyo Xtreme Racer Drift 2. Compila localmente a partir da sua própria imagem de disco de PlayStation 2 usando ps2-native-recomp.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "tokyo-xtreme-racer-zero",
+      "links": [
+        "https://github.com/PipeKnight/tokyo-xtreme-racer-zero"
+      ],
+      "stars": 3,
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Inicializador para Windows de Tokyo Xtreme Racer Zero. Compila localmente a partir da sua própria imagem de disco de PlayStation 2 usando ps2-native-recomp.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "folio.nvim",
+      "links": [
+        "https://github.com/GeorgeKiritsis/folio.nvim"
+      ],
+      "stars": 3,
+      "language": "Lua",
+      "license": "MIT",
+      "summary": "Um plugin de notebooks Jupyter em Lua para o Neovim: edite arquivos .ipynb com o Vim real, execute células em um kernel Jupyter, visualize saídas e gráficos matplotlib em braille embutidos.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "btc-migration-kit",
+      "links": [
+        "https://github.com/btcmigrationkit/btc-migration-kit"
+      ],
+      "stars": 2,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "summary": "Kit de Migração BTC: encontre saídas do Bitcoin cuja chave pública já esteja na cadeia (BIP 362) e mova-as com o signatário que você já usa. PSBTs não assinadas, modo de custódia com políticas assinadas e registro de auditoria. Não armazena chaves.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "termode.nvim",
+      "links": [
+        "https://github.com/pyeprog/termode.nvim"
+      ],
+      "stars": 2,
+      "language": "Lua",
+      "summary": "mais um plugin de terminal para nvim, mas mais suave que pele de bebê",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "llms-txt-seo-auditor",
+      "links": [
+        "https://github.com/thanvantuan/llms-txt-seo-auditor"
+      ],
+      "stars": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "summary": "CLI de Auditoria de Sites e Ferramenta Web para SEO Técnico e IA de Busca (llms.txt, Schema JSON-LD, RFC 9309 robots.txt) sem dependências",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "scanify-mcp",
+      "links": [
+        "https://github.com/techkar1m/scanify-mcp"
+      ],
+      "stars": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "summary": "Servidor MCP Scanify: agentes de IA verificam links antes de abri-los e páginas antes de digitar uma senha ou pagar. Gratuito, sem necessidade de chave.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "haystak-tds-spi",
+      "links": [
+        "https://github.com/RSKGroup/haystak-tds-spi"
+      ],
+      "stars": 1,
+      "language": "Go",
+      "license": "Apache-2.0",
+      "summary": "Gateway TDS SQL-wire sem GPL fornecido como módulos Go importáveis",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "zaif",
+      "links": [
+        "https://github.com/chy3xyz/zaif"
+      ],
+      "stars": 0,
+      "language": "Zig",
+      "summary": "Agente de codificação de IA de terminal de código aberto que você controla: um único binário estático Zig de 2.5 MB, persona e memória persistentes, CLI auto-extensível, MCP, ganchos e sandbox opcional. Compatível com OpenAI e Anthropic. MIT, sem telemetria.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "airtable-to-google-sheets",
+      "links": [
+        "https://github.com/viewcourier/airtable-to-google-sheets"
+      ],
+      "stars": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "summary": "Google Apps Script que sincroniza uma tabela ou visualização do Airtable em uma planilha do Google Sheet, com paginação, backoff e gatilho de tempo.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "internal-tool-blueprints",
+      "links": [
+        "https://github.com/samclaassen/internal-tool-blueprints"
+      ],
+      "stars": 0,
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Especificações gratuitas para ferramentas internas que você pode criar com IA (Claude, ChatGPT, Cursor, Lovable, Replit) em vez de pagar por licença de SaaS. Modelo de dados, regras, prompts em fases e critérios de aceitação. De personalsoftwarefactory.com",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "ai-pricing-mcp",
+      "links": [
+        "https://github.com/suzhe-ai/ai-pricing-mcp"
+      ],
+      "stars": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "summary": "Servidor MCP somente leitura sem dependências (stdio + remote Streamable HTTP https://suzhe.ai/mcp) para matemática de assinatura de IA vs API de 2026, status ao vivo e diagnósticos do Stripe.",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "heyalgo-plugin",
+      "links": [
+        "https://github.com/algominds-ai/heyalgo-plugin"
+      ],
+      "stars": 0,
+      "language": "Python",
+      "license": "MIT",
+      "summary": "Plugin oficial de servidor MCP HeyAlgo e skills para Claude Code, Cursor, VS Code, Cline, Kilo Code, Raycast, Google Antigravity e Gemini CLI",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "bitcoin-donations-php",
+      "links": [
+        "https://github.com/chvaja/bitcoin-donations-php"
+      ],
+      "stars": 0,
+      "language": "PHP",
+      "license": "MIT",
+      "summary": "Botão de doação em Bitcoin para o seu site ou WordPress: on-chain (xpub/multisig) e Lightning, auto-hospedado, sem terceiros, sem servidor de pagamento, sem dependências.",
+      "date": "2026-12-19"
+    },
     {
       "title": "openpilot",
       "links": [
