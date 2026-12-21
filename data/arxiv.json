@@ -1,8 +1,74 @@
 {
   "category": "Arxiv",
-  "updated_at": "2026-12-20 22:16 UTC",
+  "updated_at": "2026-12-21 19:51 UTC",
   "pending": false,
   "items": [
+    {
+      "title": "Escalonamento Fácil com Transformadores em Lote",
+      "links": [
+        "https://arxiv.org/abs/2612.31170"
+      ],
+      "summary": "Transformadores em lote executam várias pistas de transformadores estreitas com pesos separados e misturam seus fluxos residuais com uma matriz estocástica dupla aprendida. Modelos de 16 pistas igualam ou superam linhas de base densas de 76M a 4.5B.",
+      "authors": [
+        "Yuhang Zhou",
+        "Jianyu Wang",
+        "Xiangjun Fan",
+        "Chong Wang"
+      ],
+      "published_at": "2026-12-18",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "SOLO: Aprendizado por Reforço On-Policy Auto-Supervisionado a partir de Interações de Agentes Offline",
+      "links": [
+        "https://arxiv.org/abs/2612.31328"
+      ],
+      "summary": "O SOLO transforma trajetórias gravadas de agentes em tarefas auto-supervisionadas ao trocar ações ou observações por alternativas plausíveis. A política recebe recompensa por detectar a troca.",
+      "authors": [
+        "Ethan Mendes",
+        "Syrine Belakaria",
+        "Alan Ritter",
+        "Jennifer Neville",
+        "Jihoon Tack"
+      ],
+      "published_at": "2026-12-18",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "Enxames de Agentes Descentralizados: Como os Agentes se Comunicam e Coordenam?",
+      "links": [
+        "https://arxiv.org/abs/2612.31262",
+        "https://arxiv.org/abs/2612.31265"
+      ],
+      "summary": "Um estudo sistemático analisa enxames de até oito agentes de codificação em quatro modelos e cinco benchmarks. A organização do enxame importa mais do que a riqueza de comunicação.",
+      "authors": [
+        "Haizhou Shi",
+        "Srijan Bansal",
+        "Zeyu Liu",
+        "Shrey Pandit",
+        "Yiran Zhao",
+        "Yang Li",
+        "Jiayu Wang",
+        "Shafiq Joty",
+        "Semih Yavuz"
+      ],
+      "published_at": "2026-12-18",
+      "date": "2026-12-20",
+      "found_by": 2
+    },
+    {
+      "title": "O Desalinhamento Pode Escapar do Controle em Equipes de Agentes de IA?",
+      "links": [
+        "https://arxiv.org/abs/2612.31309"
+      ],
+      "summary": "Uma análise de teoria do aprendizado mostra que uma pequena quantidade de desalinhamento inicial em equipes de agentes pode se propagar até que quase qualquer ação seja tratada como aceitável.",
+      "authors": [
+        "Maria-Florina Balcan",
+        "Avrim Blum"
+      ],
+      "published_at": "2026-12-18",
+      "date": "2026-12-20"
+    },
     {
       "title": "Aprimoramento Próprio Imprudente: Medindo Se IAs Podem Ser Confiadas no Desenvolvimento de IA",
       "links": [
